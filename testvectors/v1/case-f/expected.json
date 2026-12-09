@@ -1,0 +1,33 @@
+{
+  "about": "Two slots without modelName labels: hardware unconfirmed, so calibrated rules are indeterminate and model-based identity rules have no evidence.",
+  "profile": "../profile.json",
+  "scrapes": [
+    {
+      "file": "scrape-00-node-a-2026-10-16T000000Z.prom",
+      "observed_at": "2026-10-16T00:00:00Z",
+      "node_hint": null
+    },
+    {
+      "file": "scrape-01-node-a-2026-10-16T000100Z.prom",
+      "observed_at": "2026-10-16T00:01:00Z",
+      "node_hint": null
+    }
+  ],
+  "window": {
+    "start": "2026-10-16T00:00:00Z",
+    "end": "2026-10-16T00:02:00Z"
+  },
+  "first_sample_line": "DCGM_FI_DEV_SM_CLOCK{gpu=\"0\",UUID=\"GPU-node-a-00-0000-0000-000000000000\",pci_bus_id=\"00000000:18:00.0\",device=\"nvidia0\",Hostname=\"node-a\",DCGM_FI_DRIVER_VERSION=\"550.90.07\"} 1980",
+  "first_sample_raw_digest": "sha256:5437f53102a400405384e9dbd7ff41d084f7c897a6abb0d91c4da0d2cc781e65",
+  "observation_count_all_scrapes": 274,
+  "observation_count_in_scope": 274,
+  "first_in_scope_observation_digest": "sha256:13bbe75dcf2dada0d11814ce4fa92e54d4339664d38caa87c3321762fad94f6b",
+  "in_scope_observations_root": "sha256:35af6223950c6c5d1ccc09132d0eec3ee960ead9c68705f39940558b0bb82f62",
+  "evaluation_canonical_sha256": "306c4e22be542fb9927b4384a4d6f0da2c84b08a9fa0c45e2c94d3badeea8556",
+  "summary": {
+    "matched": 2,
+    "potential_discrepancy": 0,
+    "unobserved": 2,
+    "indeterminate": 6
+  }
+}

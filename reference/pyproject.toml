@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cem-reference"
+version = "0.1.0"
+description = "Compute Evidence Middleware: reference implementation of the evidence format, policy engine and offline verifier"
+requires-python = ">=3.11"
+dependencies = ["cryptography>=42"]
+
+[project.optional-dependencies]
+test = ["pytest>=8", "jsonschema>=4.18"]
+
+[project.scripts]
+cem = "cem.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["cem*"]

@@ -1,0 +1,297 @@
+{
+  "schema": "cem.evaluation/1",
+  "engine": "cem-eval/1",
+  "profile": {
+    "id": "example-provider-x-h100-reservation",
+    "version": "1",
+    "digest": "sha256:693d69dbe942cb9319b0c7628d48b650758b895f463da929a1bed679c1999fa1"
+  },
+  "window": {
+    "start": "2026-10-16T00:00:00Z",
+    "end": "2026-10-16T00:01:00Z"
+  },
+  "sampling": {
+    "interval_seconds": 60,
+    "expected_slots_per_node": 1
+  },
+  "compatibility": {
+    "status": "compatible",
+    "reasons": [],
+    "supported_profile": "h100-sxm-8x-dedicated",
+    "observed_models": [
+      "NVIDIA H100 80GB HBM3"
+    ]
+  },
+  "coverage": {
+    "node-a": {
+      "expected": 1,
+      "received": 1,
+      "gaps": []
+    }
+  },
+  "results": [
+    {
+      "expectation_id": "gpu-count",
+      "rule": "gpu_count_eq",
+      "params": {
+        "count": 8
+      },
+      "origin": "imported-from-contract",
+      "status": "matched",
+      "reason": null,
+      "coverage": "1",
+      "min_coverage": "0.99",
+      "mismatch_count": 0,
+      "mismatches": [],
+      "conflict_count": 0,
+      "conflicts": [],
+      "inputs": {
+        "count": 8,
+        "root": "sha256:68885f03c1c78befcbd5f2c167cae94c30db97c77d706f206b07455019f33405"
+      },
+      "source_classes": [
+        "guest-observed"
+      ]
+    },
+    {
+      "expectation_id": "gpu-model",
+      "rule": "gpu_model_in",
+      "params": {
+        "models": [
+          "NVIDIA H100 80GB HBM3"
+        ]
+      },
+      "origin": "imported-from-contract",
+      "status": "matched",
+      "reason": null,
+      "coverage": "1",
+      "min_coverage": "0.99",
+      "mismatch_count": 0,
+      "mismatches": [],
+      "conflict_count": 0,
+      "conflicts": [],
+      "inputs": {
+        "count": 8,
+        "root": "sha256:68885f03c1c78befcbd5f2c167cae94c30db97c77d706f206b07455019f33405"
+      },
+      "source_classes": [
+        "guest-observed"
+      ]
+    },
+    {
+      "expectation_id": "no-mig",
+      "rule": "mig_disabled",
+      "params": {},
+      "origin": "customer-entered",
+      "status": "matched",
+      "reason": null,
+      "coverage": "1",
+      "min_coverage": "0.99",
+      "mismatch_count": 0,
+      "mismatches": [],
+      "conflict_count": 0,
+      "conflicts": [],
+      "inputs": {
+        "count": 8,
+        "root": "sha256:7bad687d764c70f7805b2c3ac8e84e50ba0a1e34cac8cb148a817d50251e5680"
+      },
+      "source_classes": [
+        "guest-observed"
+      ]
+    },
+    {
+      "expectation_id": "fb-total",
+      "rule": "min_value",
+      "params": {
+        "metric": "gpu.fb_total",
+        "min": "81559"
+      },
+      "origin": "vendor-template",
+      "status": "matched",
+      "reason": null,
+      "coverage": "1",
+      "min_coverage": "0.99",
+      "mismatch_count": 0,
+      "mismatches": [],
+      "conflict_count": 0,
+      "conflicts": [],
+      "inputs": {
+        "count": 8,
+        "root": "sha256:c3426b45ccdc61814ce7646e3b19f799956ce037e3d873e9c5ce527e95de409d"
+      },
+      "source_classes": [
+        "derived"
+      ]
+    },
+    {
+      "expectation_id": "power-limit",
+      "rule": "min_value",
+      "params": {
+        "metric": "gpu.power_limit",
+        "min": "700"
+      },
+      "origin": "vendor-template",
+      "status": "matched",
+      "reason": null,
+      "coverage": "1",
+      "min_coverage": "0.99",
+      "mismatch_count": 0,
+      "mismatches": [],
+      "conflict_count": 0,
+      "conflicts": [],
+      "inputs": {
+        "count": 8,
+        "root": "sha256:c2d118d1d7bf9e8d4c72e81741bfcef5401141d788ffde646db1a0a591598ed2"
+      },
+      "source_classes": [
+        "guest-observed"
+      ]
+    },
+    {
+      "expectation_id": "sm-clock-busy",
+      "rule": "min_percentile",
+      "params": {
+        "metric": "gpu.sm_clock",
+        "percentile": 50,
+        "min": "1700",
+        "when": {
+          "metric": "gpu.util",
+          "gte": "80"
+        }
+      },
+      "origin": "customer-entered",
+      "status": "potential_discrepancy",
+      "reason": null,
+      "coverage": "1",
+      "min_coverage": "0.99",
+      "mismatch_count": 2,
+      "mismatches": [
+        {
+          "node": "node-a",
+          "gpu": "2",
+          "gpu_uuid": "GPU-node-a-02-0000-0000-000000000000",
+          "at": null,
+          "metric": "gpu.sm_clock.p50",
+          "value": "1410",
+          "n": 1
+        },
+        {
+          "node": "node-a",
+          "gpu": "5",
+          "gpu_uuid": "GPU-node-a-05-0000-0000-000000000000",
+          "at": null,
+          "metric": "gpu.sm_clock.p50",
+          "value": "1410",
+          "n": 1
+        }
+      ],
+      "conflict_count": 0,
+      "conflicts": [],
+      "inputs": {
+        "count": 16,
+        "root": "sha256:fb4784d1981c6a4d115c9154ac9f788c657f81d23c432abe0a867a9f3b413873"
+      },
+      "source_classes": [
+        "guest-observed"
+      ]
+    },
+    {
+      "expectation_id": "no-xid",
+      "rule": "no_nonzero",
+      "params": {
+        "metric": "gpu.xid_last"
+      },
+      "origin": "customer-entered",
+      "status": "matched",
+      "reason": null,
+      "coverage": "1",
+      "min_coverage": "0.99",
+      "mismatch_count": 0,
+      "mismatches": [],
+      "conflict_count": 0,
+      "conflicts": [],
+      "inputs": {
+        "count": 8,
+        "root": "sha256:1e67c80d825f92b0ae6e78e829f9eeed957ffadaac65bad1a0fe48911f2ce486"
+      },
+      "source_classes": [
+        "guest-observed"
+      ]
+    },
+    {
+      "expectation_id": "no-dbe",
+      "rule": "counter_increase_max",
+      "params": {
+        "metric": "gpu.ecc_dbe_volatile",
+        "max": "0"
+      },
+      "origin": "customer-entered",
+      "status": "matched",
+      "reason": null,
+      "coverage": "1",
+      "min_coverage": "0.99",
+      "mismatch_count": 0,
+      "mismatches": [],
+      "conflict_count": 0,
+      "conflicts": [],
+      "inputs": {
+        "count": 8,
+        "root": "sha256:43c4c3458f73707fd6d30c26b5bb287ae4eb6f9e3d77ac0c2d99bd28c998b0c5"
+      },
+      "source_classes": [
+        "guest-observed"
+      ]
+    },
+    {
+      "expectation_id": "no-row-remap-failure",
+      "rule": "no_nonzero",
+      "params": {
+        "metric": "gpu.row_remap_failure"
+      },
+      "origin": "vendor-template",
+      "status": "matched",
+      "reason": null,
+      "coverage": "1",
+      "min_coverage": "0.99",
+      "mismatch_count": 0,
+      "mismatches": [],
+      "conflict_count": 0,
+      "conflicts": [],
+      "inputs": {
+        "count": 8,
+        "root": "sha256:2c177b2205add7b9b96540e10b8447d683c25bc89d2563c6e548c5870fb60eca"
+      },
+      "source_classes": [
+        "guest-observed"
+      ]
+    },
+    {
+      "expectation_id": "heartbeat",
+      "rule": "sample_coverage_min",
+      "params": {},
+      "origin": "customer-entered",
+      "status": "matched",
+      "reason": null,
+      "coverage": "1",
+      "min_coverage": "0.99",
+      "mismatch_count": 0,
+      "mismatches": [],
+      "conflict_count": 0,
+      "conflicts": [],
+      "inputs": {
+        "count": 145,
+        "root": "sha256:8319836a393a2fd36e7ed86bcc032110ea547c9e885eecdd0d9f4fccd3396111"
+      },
+      "source_classes": [
+        "derived",
+        "guest-observed"
+      ]
+    }
+  ],
+  "summary": {
+    "matched": 9,
+    "potential_discrepancy": 1,
+    "unobserved": 0,
+    "indeterminate": 0
+  }
+}

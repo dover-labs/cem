@@ -1,0 +1,165 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://doverlabs.xyz/cem/schemas/v1/bundle.schema.json",
+  "title": "CEM evidence bundle (cem.bundle/1)",
+  "description": "Signed, content-addressed, chainable record of one evaluated window. Integrity and origin only: it does not show that sources were truthful.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "bundle_id",
+    "body",
+    "signature"
+  ],
+  "properties": {
+    "bundle_id": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "signature": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "alg",
+        "key_id",
+        "value"
+      ],
+      "properties": {
+        "alg": {
+          "const": "ed25519"
+        },
+        "key_id": {
+          "type": "string",
+          "pattern": "^ed25519:[0-9a-f]{64}$"
+        },
+        "value": {
+          "type": "string",
+          "contentEncoding": "base64"
+        }
+      }
+    },
+    "body": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema",
+        "created_at",
+        "collector",
+        "profile",
+        "engine",
+        "window",
+        "observations",
+        "evaluation",
+        "source_classes",
+        "limitations",
+        "prev"
+      ],
+      "properties": {
+        "schema": {
+          "const": "cem.bundle/1"
+        },
+        "created_at": {
+          "type": "string",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
+        },
+        "collector": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "software",
+            "key_id"
+          ],
+          "properties": {
+            "id": {
+              "type": "string"
+            },
+            "software": {
+              "type": "string"
+            },
+            "key_id": {
+              "type": "string",
+              "pattern": "^ed25519:[0-9a-f]{64}$"
+            }
+          }
+        },
+        "profile": {
+          "$ref": "evaluation.schema.json#/$defs/profile_ref"
+        },
+        "engine": {
+          "const": "cem-eval/1"
+        },
+        "window": {
+          "$ref": "evaluation.schema.json#/$defs/window"
+        },
+        "observations": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "count",
+            "root",
+            "inline"
+          ],
+          "properties": {
+            "count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "root": {
+              "type": "string",
+              "pattern": "^sha256:[0-9a-f]{64}$"
+            },
+            "inline": {
+              "oneOf": [
+                {
+                  "type": "array",
+                  "items": {
+                    "$ref": "observation.schema.json"
+                  }
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          }
+        },
+        "evaluation": {
+          "$ref": "evaluation.schema.json"
+        },
+        "source_classes": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "guest-observed",
+              "externally-observed",
+              "provider-supplied",
+              "hardware-attested",
+              "cross-source-corroborated",
+              "co-signed",
+              "derived"
+            ]
+          }
+        },
+        "limitations": {
+          "type": "array",
+          "minItems": 5,
+          "items": {
+            "type": "string"
+          }
+        },
+        "prev": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "^sha256:[0-9a-f]{64}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

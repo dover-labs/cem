@@ -1,0 +1,38 @@
+{
+  "about": "Parser edge cases: a BOM before the first line (that line becomes unparseable), an exponent beyond 30 (unsupported value; labels still count), an empty GPU_I_ID label (absent, so MIG off), spaces and a trailing comma inside GPU2's braces (valid), a repeated label and an unknown escape (unparseable). A second scrape at the same instant reports a different ECC counter for GPU6 (multiple_values conflict).",
+  "profile": "../profile.json",
+  "scrapes": [
+    {
+      "file": "scrape-00-node-a-2026-10-16T000000Z.prom",
+      "observed_at": "2026-10-16T00:00:00Z",
+      "node_hint": null
+    },
+    {
+      "file": "scrape-01-node-a-2026-10-16T000000Z.prom",
+      "observed_at": "2026-10-16T00:00:00Z",
+      "node_hint": null
+    },
+    {
+      "file": "scrape-02-node-a-2026-10-16T000100Z.prom",
+      "observed_at": "2026-10-16T00:01:00Z",
+      "node_hint": null
+    }
+  ],
+  "window": {
+    "start": "2026-10-16T00:00:00Z",
+    "end": "2026-10-16T00:02:00Z"
+  },
+  "first_sample_line": "DCGM_FI_DEV_SM_CLOCK{gpu=\"0\",UUID=\"GPU-node-a-00-0000-0000-000000000000\",pci_bus_id=\"00000000:18:00.0\",device=\"nvidia0\",modelName=\"NVIDIA H100 80GB HBM3\",Hostname=\"node-a\",DCGM_FI_DRIVER_VERSION=\"550.90.07\"} 1980",
+  "first_sample_raw_digest": "sha256:21404ab021b6773716df94ed69210b73faf9d82834d4e01e4549a8810366d14b",
+  "observation_count_all_scrapes": 434,
+  "observation_count_in_scope": 327,
+  "first_in_scope_observation_digest": "sha256:cd24c93f8a5f98b954f4ee9620338f65b7d68c58ccd881e4d34275f4d2a5bea2",
+  "in_scope_observations_root": "sha256:04aa74dfe40ab722a08425e12c77613d3871fe7bb3dbfcad507bad5422121082",
+  "evaluation_canonical_sha256": "6593eeb4d854b97db5294e908e54109c02e8acbf9d52f6af59dbdede43c27a64",
+  "summary": {
+    "matched": 9,
+    "potential_discrepancy": 0,
+    "unobserved": 0,
+    "indeterminate": 1
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://doverlabs.xyz/cem/schemas/v1/observation.schema.json",
+  "title": "CEM observation (cem.observation/1)",
+  "description": "One normalized value from one source at one instant. Values are strings; numbers use plain decimal notation.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "source",
+    "node",
+    "gpu",
+    "gpu_uuid",
+    "metric",
+    "unit",
+    "definition",
+    "value",
+    "observed_at",
+    "raw_digest",
+    "extra"
+  ],
+  "properties": {
+    "schema": {
+      "const": "cem.observation/1"
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "adapter",
+        "adapter_version",
+        "class"
+      ],
+      "properties": {
+        "adapter": {
+          "type": "string",
+          "minLength": 1
+        },
+        "adapter_version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "class": {
+          "enum": [
+            "guest-observed",
+            "externally-observed",
+            "provider-supplied",
+            "hardware-attested",
+            "cross-source-corroborated",
+            "co-signed",
+            "derived"
+          ]
+        }
+      }
+    },
+    "node": {
+      "type": "string",
+      "minLength": 1
+    },
+    "gpu": {
+      "oneOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "gpu_uuid": {
+      "oneOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "metric": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_]*(\\.[a-z0-9_]+)+$"
+    },
+    "unit": {
+      "type": "string",
+      "minLength": 1
+    },
+    "definition": {
+      "type": "string",
+      "pattern": "^[a-z0-9_-]+:.+@[0-9]+$",
+      "description": "namespace:identifier@version"
+    },
+    "value": {
+      "type": "string"
+    },
+    "observed_at": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
+    },
+    "raw_digest": {
+      "oneOf": [
+        {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "extra": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

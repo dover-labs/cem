@@ -1,0 +1,2955 @@
+{
+  "bundle_id": "sha256:413ad8628304a8340f3064f2d62733e73f6098f1e91ce4ba6d2a679c4faaf991",
+  "body": {
+    "schema": "cem.bundle/1",
+    "created_at": "2026-10-16T00:01:00Z",
+    "collector": {
+      "id": "collector-test",
+      "software": "cem-reference/0.1.0",
+      "key_id": "ed25519:fc27923b8cbdaa88c3d7a960897a94f6ca0661e442e67973729dbf60d0481666"
+    },
+    "profile": {
+      "id": "example-provider-x-h100-reservation",
+      "version": "1",
+      "digest": "sha256:693d69dbe942cb9319b0c7628d48b650758b895f463da929a1bed679c1999fa1"
+    },
+    "engine": "cem-eval/1",
+    "window": {
+      "start": "2026-10-16T00:00:00Z",
+      "end": "2026-10-16T00:01:00Z"
+    },
+    "observations": {
+      "count": 145,
+      "root": "sha256:8319836a393a2fd36e7ed86bcc032110ea547c9e885eecdd0d9f4fccd3396111",
+      "inline": [
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": null,
+          "gpu_uuid": null,
+          "metric": "node.driver_version",
+          "unit": "label",
+          "definition": "dcgm:label:DCGM_FI_DRIVER_VERSION@1",
+          "value": "550.90.07",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:21404ab021b6773716df94ed69210b73faf9d82834d4e01e4549a8810366d14b",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "0",
+          "gpu_uuid": "GPU-node-a-00-0000-0000-000000000000",
+          "metric": "gpu.ecc_dbe_volatile",
+          "unit": "count",
+          "definition": "dcgm:DCGM_FI_DEV_ECC_DBE_VOL_TOTAL@1",
+          "value": "0",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:84ecfb94d9eadd3e0a13daf17d39ef002a01dfe89b80f0c7cc045b014626eeba",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "0",
+          "gpu_uuid": "GPU-node-a-00-0000-0000-000000000000",
+          "metric": "gpu.fb_free",
+          "unit": "MiB",
+          "definition": "dcgm:DCGM_FI_DEV_FB_FREE@1",
+          "value": "19968",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:565aa105f0a5afd78647c3fd84bf7a84b23a3ce73e78e4504c88c36aa11fbbcd",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "0",
+          "gpu_uuid": "GPU-node-a-00-0000-0000-000000000000",
+          "metric": "gpu.fb_reserved",
+          "unit": "MiB",
+          "definition": "dcgm:DCGM_FI_DEV_FB_RESERVED@1",
+          "value": "591",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:44d96dc22d635910fde849a05adaf996a40968a631ecad2ea1f77ecfdaf2771c",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "derived"
+          },
+          "node": "node-a",
+          "gpu": "0",
+          "gpu_uuid": "GPU-node-a-00-0000-0000-000000000000",
+          "metric": "gpu.fb_total",
+          "unit": "MiB",
+          "definition": "derived:fb_free+fb_used+fb_reserved@1",
+          "value": "81559",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:38b4932ff4242731908abcbd37573d705a5a7c9dd394c1f59b99374d3f4d81ea",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "0",
+          "gpu_uuid": "GPU-node-a-00-0000-0000-000000000000",
+          "metric": "gpu.fb_used",
+          "unit": "MiB",
+          "definition": "dcgm:DCGM_FI_DEV_FB_USED@1",
+          "value": "61000",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:98150ea2999ae272005daab9a15fad0ed7c9561d5210c62a3a16ecf969ea6b42",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "0",
+          "gpu_uuid": "GPU-node-a-00-0000-0000-000000000000",
+          "metric": "gpu.mem_clock",
+          "unit": "MHz",
+          "definition": "dcgm:DCGM_FI_DEV_MEM_CLOCK@1",
+          "value": "2619",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:a39476c11f5ff37fe41b3ca50031beb137e80b3919d5646df4a7572d07ec137f",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "0",
+          "gpu_uuid": "GPU-node-a-00-0000-0000-000000000000",
+          "metric": "gpu.mig_mode",
+          "unit": "bool",
+          "definition": "dcgm:label:GPU_I_ID-present@1",
+          "value": "0",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:21404ab021b6773716df94ed69210b73faf9d82834d4e01e4549a8810366d14b",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "0",
+          "gpu_uuid": "GPU-node-a-00-0000-0000-000000000000",
+          "metric": "gpu.model",
+          "unit": "label",
+          "definition": "dcgm:label:modelName@1",
+          "value": "NVIDIA H100 80GB HBM3",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:21404ab021b6773716df94ed69210b73faf9d82834d4e01e4549a8810366d14b",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "0",
+          "gpu_uuid": "GPU-node-a-00-0000-0000-000000000000",
+          "metric": "gpu.nvlink_bandwidth_total",
+          "unit": "count",
+          "definition": "dcgm:DCGM_FI_DEV_NVLINK_BANDWIDTH_TOTAL@1",
+          "value": "1000000",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:720f5efcc8ac3a57e4215f72f19e9d11af9a3b66d5a777fb30b35ca5204ca783",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "0",
+          "gpu_uuid": "GPU-node-a-00-0000-0000-000000000000",
+          "metric": "gpu.pcie_replay",
+          "unit": "count",
+          "definition": "dcgm:DCGM_FI_DEV_PCIE_REPLAY_COUNTER@1",
+          "value": "0",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:64d8cb1e35eca61749cc4086e3135b56bcad1c954c506e8ba992f4c1697fe682",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "0",
+          "gpu_uuid": "GPU-node-a-00-0000-0000-000000000000",
+          "metric": "gpu.power",
+          "unit": "W",
+          "definition": "dcgm:DCGM_FI_DEV_POWER_USAGE@1",
+          "value": "690.025",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:080a8babeeac3303e798ae7935fd57b71f712202d525e07588005d5e9a93082b",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "0",
+          "gpu_uuid": "GPU-node-a-00-0000-0000-000000000000",
+          "metric": "gpu.power_limit",
+          "unit": "W",
+          "definition": "dcgm:DCGM_FI_DEV_ENFORCED_POWER_LIMIT@1",
+          "value": "700",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:2d428d034b8a49a00758cd392e3b766aa3c731916bb962ae83a8d9f1d035ba1b",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "0",
+          "gpu_uuid": "GPU-node-a-00-0000-0000-000000000000",
+          "metric": "gpu.remapped_rows_uncorrectable",
+          "unit": "count",
+          "definition": "dcgm:DCGM_FI_DEV_UNCORRECTABLE_REMAPPED_ROWS@1",
+          "value": "0",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:7d50d16996c3168080cfc8caa6cfe3607a53eda771b3fb26349842fbf9fa2f3b",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "0",
+          "gpu_uuid": "GPU-node-a-00-0000-0000-000000000000",
+          "metric": "gpu.row_remap_failure",
+          "unit": "bool",
+          "definition": "dcgm:DCGM_FI_DEV_ROW_REMAP_FAILURE@1",
+          "value": "0",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:684ba15b8d9d34fe377a155cc5c45f8c37eeb9167b64ec7d2f3cba9cc4001b5c",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "0",
+          "gpu_uuid": "GPU-node-a-00-0000-0000-000000000000",
+          "metric": "gpu.sm_clock",
+          "unit": "MHz",
+          "definition": "dcgm:DCGM_FI_DEV_SM_CLOCK@1",
+          "value": "1980",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:21404ab021b6773716df94ed69210b73faf9d82834d4e01e4549a8810366d14b",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "0",
+          "gpu_uuid": "GPU-node-a-00-0000-0000-000000000000",
+          "metric": "gpu.temp",
+          "unit": "Cel",
+          "definition": "dcgm:DCGM_FI_DEV_GPU_TEMP@1",
+          "value": "61",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:11241c92a26490229bc3da3bf3d2ba5346b0573b14a8e90947770233029cbdf1",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "0",
+          "gpu_uuid": "GPU-node-a-00-0000-0000-000000000000",
+          "metric": "gpu.util",
+          "unit": "%",
+          "definition": "dcgm:DCGM_FI_DEV_GPU_UTIL@1",
+          "value": "96",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:564a83800f19673a181f2426e1e93e6fde3772b89130fd0685752d225c34d46b",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "0",
+          "gpu_uuid": "GPU-node-a-00-0000-0000-000000000000",
+          "metric": "gpu.xid_last",
+          "unit": "code",
+          "definition": "dcgm:DCGM_FI_DEV_XID_ERRORS@1",
+          "value": "0",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:44fc7e338e37f15ed37994c5caa9dbdba6334e76e19a4517a21b4f4e579e174a",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "1",
+          "gpu_uuid": "GPU-node-a-01-0000-0000-000000000000",
+          "metric": "gpu.ecc_dbe_volatile",
+          "unit": "count",
+          "definition": "dcgm:DCGM_FI_DEV_ECC_DBE_VOL_TOTAL@1",
+          "value": "0",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:dee9ff6aa4969e4e66c2895c2f7231e972ceab68e68d6dee2de2e1effc35f9f5",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "1",
+          "gpu_uuid": "GPU-node-a-01-0000-0000-000000000000",
+          "metric": "gpu.fb_free",
+          "unit": "MiB",
+          "definition": "dcgm:DCGM_FI_DEV_FB_FREE@1",
+          "value": "19968",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:828cef8c2df085c67ed4dfecd160742704d16398ab99366b8cb2e4905f60e334",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "1",
+          "gpu_uuid": "GPU-node-a-01-0000-0000-000000000000",
+          "metric": "gpu.fb_reserved",
+          "unit": "MiB",
+          "definition": "dcgm:DCGM_FI_DEV_FB_RESERVED@1",
+          "value": "591",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:a70297b9472b221b8db649ec65baf3dbbc5104c5ef61a676107ad9d09cba41d7",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "derived"
+          },
+          "node": "node-a",
+          "gpu": "1",
+          "gpu_uuid": "GPU-node-a-01-0000-0000-000000000000",
+          "metric": "gpu.fb_total",
+          "unit": "MiB",
+          "definition": "derived:fb_free+fb_used+fb_reserved@1",
+          "value": "81559",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:418a94351110b86845b4f34b8481401147047c7e6c562fc1b2b8365f795fdf84",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "1",
+          "gpu_uuid": "GPU-node-a-01-0000-0000-000000000000",
+          "metric": "gpu.fb_used",
+          "unit": "MiB",
+          "definition": "dcgm:DCGM_FI_DEV_FB_USED@1",
+          "value": "61000",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:7615c4bff8fc25797113d97d026585d9f1155f1cce36acb5ff3a095999e1a412",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "1",
+          "gpu_uuid": "GPU-node-a-01-0000-0000-000000000000",
+          "metric": "gpu.mem_clock",
+          "unit": "MHz",
+          "definition": "dcgm:DCGM_FI_DEV_MEM_CLOCK@1",
+          "value": "2619",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:cc71dc3d429594f3c768a99704b5c89e5947f4bf9719ad336198b459c2c13580",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "1",
+          "gpu_uuid": "GPU-node-a-01-0000-0000-000000000000",
+          "metric": "gpu.mig_mode",
+          "unit": "bool",
+          "definition": "dcgm:label:GPU_I_ID-present@1",
+          "value": "0",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:a764236fb23ffa2c34170a6f81eb703233bd2040b0fd750606fcc4a982b0db8b",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "1",
+          "gpu_uuid": "GPU-node-a-01-0000-0000-000000000000",
+          "metric": "gpu.model",
+          "unit": "label",
+          "definition": "dcgm:label:modelName@1",
+          "value": "NVIDIA H100 80GB HBM3",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:a764236fb23ffa2c34170a6f81eb703233bd2040b0fd750606fcc4a982b0db8b",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "1",
+          "gpu_uuid": "GPU-node-a-01-0000-0000-000000000000",
+          "metric": "gpu.nvlink_bandwidth_total",
+          "unit": "count",
+          "definition": "dcgm:DCGM_FI_DEV_NVLINK_BANDWIDTH_TOTAL@1",
+          "value": "1000000",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:24f0731d566d5f57309ad7c86458ecaba486b821c2381e892cf64148cc6b9180",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "1",
+          "gpu_uuid": "GPU-node-a-01-0000-0000-000000000000",
+          "metric": "gpu.pcie_replay",
+          "unit": "count",
+          "definition": "dcgm:DCGM_FI_DEV_PCIE_REPLAY_COUNTER@1",
+          "value": "0",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:da37f728f829615d0d3d2bfffb14a8f3443de0b1cc43857abe51cc37389a7254",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "1",
+          "gpu_uuid": "GPU-node-a-01-0000-0000-000000000000",
+          "metric": "gpu.power",
+          "unit": "W",
+          "definition": "dcgm:DCGM_FI_DEV_POWER_USAGE@1",
+          "value": "690.125",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:11d17b7f41b98c62b1c01983a24272028478aba6f2a1a78805e9cb397a87d2fd",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "1",
+          "gpu_uuid": "GPU-node-a-01-0000-0000-000000000000",
+          "metric": "gpu.power_limit",
+          "unit": "W",
+          "definition": "dcgm:DCGM_FI_DEV_ENFORCED_POWER_LIMIT@1",
+          "value": "700",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:f7111b65d3e7c554ca61d94b9e6711542aa23a4e717663067350b9c250d56247",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "1",
+          "gpu_uuid": "GPU-node-a-01-0000-0000-000000000000",
+          "metric": "gpu.remapped_rows_uncorrectable",
+          "unit": "count",
+          "definition": "dcgm:DCGM_FI_DEV_UNCORRECTABLE_REMAPPED_ROWS@1",
+          "value": "0",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:55f3208d220d5328c615514a5ecd6a16313b31f1ad40b8f5bf18357c50877a99",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "1",
+          "gpu_uuid": "GPU-node-a-01-0000-0000-000000000000",
+          "metric": "gpu.row_remap_failure",
+          "unit": "bool",
+          "definition": "dcgm:DCGM_FI_DEV_ROW_REMAP_FAILURE@1",
+          "value": "0",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:fa8188749ed4f02d7de6463844f22d4339c370dd60332a7544f998fa48f45693",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "1",
+          "gpu_uuid": "GPU-node-a-01-0000-0000-000000000000",
+          "metric": "gpu.sm_clock",
+          "unit": "MHz",
+          "definition": "dcgm:DCGM_FI_DEV_SM_CLOCK@1",
+          "value": "1980",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:a764236fb23ffa2c34170a6f81eb703233bd2040b0fd750606fcc4a982b0db8b",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "1",
+          "gpu_uuid": "GPU-node-a-01-0000-0000-000000000000",
+          "metric": "gpu.temp",
+          "unit": "Cel",
+          "definition": "dcgm:DCGM_FI_DEV_GPU_TEMP@1",
+          "value": "62",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:834eafacafd26f15e53611fd7cdee301291208b66dc73684e50544abf697b42e",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "1",
+          "gpu_uuid": "GPU-node-a-01-0000-0000-000000000000",
+          "metric": "gpu.util",
+          "unit": "%",
+          "definition": "dcgm:DCGM_FI_DEV_GPU_UTIL@1",
+          "value": "96",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:c73c27aa8f6db06681dd5258a8052e6247a102276d65bd73dd928df54d37c43c",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "1",
+          "gpu_uuid": "GPU-node-a-01-0000-0000-000000000000",
+          "metric": "gpu.xid_last",
+          "unit": "code",
+          "definition": "dcgm:DCGM_FI_DEV_XID_ERRORS@1",
+          "value": "0",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:2e678750c122d40bea711ba57377ff28d4b4a9cc588b2e49ae3bb00b46ef00df",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "2",
+          "gpu_uuid": "GPU-node-a-02-0000-0000-000000000000",
+          "metric": "gpu.ecc_dbe_volatile",
+          "unit": "count",
+          "definition": "dcgm:DCGM_FI_DEV_ECC_DBE_VOL_TOTAL@1",
+          "value": "0",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:d705f6739bbb5ce8c6606d17b780e037a699585aaa6e0564e4055a91ce7a0342",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "2",
+          "gpu_uuid": "GPU-node-a-02-0000-0000-000000000000",
+          "metric": "gpu.fb_free",
+          "unit": "MiB",
+          "definition": "dcgm:DCGM_FI_DEV_FB_FREE@1",
+          "value": "19968",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:8492768dfd6c4a4499da72d6dbbf3ae563ee05f6429acee84c4e32c91143a351",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "2",
+          "gpu_uuid": "GPU-node-a-02-0000-0000-000000000000",
+          "metric": "gpu.fb_reserved",
+          "unit": "MiB",
+          "definition": "dcgm:DCGM_FI_DEV_FB_RESERVED@1",
+          "value": "591",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:3999429d74e833261db334ce5bf03d6b294e19427617f2da5483c35189e2f156",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "derived"
+          },
+          "node": "node-a",
+          "gpu": "2",
+          "gpu_uuid": "GPU-node-a-02-0000-0000-000000000000",
+          "metric": "gpu.fb_total",
+          "unit": "MiB",
+          "definition": "derived:fb_free+fb_used+fb_reserved@1",
+          "value": "81559",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:c1c900752107caf61181c2952c3000337cabbd17617ac210a4a00dcd67b15f20",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "2",
+          "gpu_uuid": "GPU-node-a-02-0000-0000-000000000000",
+          "metric": "gpu.fb_used",
+          "unit": "MiB",
+          "definition": "dcgm:DCGM_FI_DEV_FB_USED@1",
+          "value": "61000",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:2c27e17147bb53c3e974eca34922e7b0ad2c37d7b7963fddceac1d11240a613e",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "2",
+          "gpu_uuid": "GPU-node-a-02-0000-0000-000000000000",
+          "metric": "gpu.mem_clock",
+          "unit": "MHz",
+          "definition": "dcgm:DCGM_FI_DEV_MEM_CLOCK@1",
+          "value": "2619",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:ec29ea31c97b167a3c467d31715d96e0e2d177787a1d1df3e7fe43d76ff2e0e3",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "2",
+          "gpu_uuid": "GPU-node-a-02-0000-0000-000000000000",
+          "metric": "gpu.mig_mode",
+          "unit": "bool",
+          "definition": "dcgm:label:GPU_I_ID-present@1",
+          "value": "0",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:3e797bebfc4fd9fe504869e99f20ec7775582b76961b5588ddc0c197aa92d4ed",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "2",
+          "gpu_uuid": "GPU-node-a-02-0000-0000-000000000000",
+          "metric": "gpu.model",
+          "unit": "label",
+          "definition": "dcgm:label:modelName@1",
+          "value": "NVIDIA H100 80GB HBM3",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:3e797bebfc4fd9fe504869e99f20ec7775582b76961b5588ddc0c197aa92d4ed",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "2",
+          "gpu_uuid": "GPU-node-a-02-0000-0000-000000000000",
+          "metric": "gpu.nvlink_bandwidth_total",
+          "unit": "count",
+          "definition": "dcgm:DCGM_FI_DEV_NVLINK_BANDWIDTH_TOTAL@1",
+          "value": "1000000",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:62f513ffeb7e42f28f986e710cfabfc0df8d93aa1dd89ed1013b5137021c4d89",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "2",
+          "gpu_uuid": "GPU-node-a-02-0000-0000-000000000000",
+          "metric": "gpu.pcie_replay",
+          "unit": "count",
+          "definition": "dcgm:DCGM_FI_DEV_PCIE_REPLAY_COUNTER@1",
+          "value": "0",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:6ad28039164d0ba2b2a1818d711a45b8bd4b0a164bdb741ae23f56b1430df0b7",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "2",
+          "gpu_uuid": "GPU-node-a-02-0000-0000-000000000000",
+          "metric": "gpu.power",
+          "unit": "W",
+          "definition": "dcgm:DCGM_FI_DEV_POWER_USAGE@1",
+          "value": "690.225",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:01a5410566df8bc5f3383072beeadb47a697e5817be518020a3f33e3c690f752",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "2",
+          "gpu_uuid": "GPU-node-a-02-0000-0000-000000000000",
+          "metric": "gpu.power_limit",
+          "unit": "W",
+          "definition": "dcgm:DCGM_FI_DEV_ENFORCED_POWER_LIMIT@1",
+          "value": "700",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:2b6b788d166e1690fe23128a0076f9e468dbe3c1ac5e11f0ba69bc88b38400aa",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "2",
+          "gpu_uuid": "GPU-node-a-02-0000-0000-000000000000",
+          "metric": "gpu.remapped_rows_uncorrectable",
+          "unit": "count",
+          "definition": "dcgm:DCGM_FI_DEV_UNCORRECTABLE_REMAPPED_ROWS@1",
+          "value": "0",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:75dec89b1e4999cd0d9a01cb9e98ad956159b961bcdad708425247588f433626",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "2",
+          "gpu_uuid": "GPU-node-a-02-0000-0000-000000000000",
+          "metric": "gpu.row_remap_failure",
+          "unit": "bool",
+          "definition": "dcgm:DCGM_FI_DEV_ROW_REMAP_FAILURE@1",
+          "value": "0",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:4c674773e5d7c1e54bb467d84ee51cb0d7cb3efafe44c8d086e88e05f988ae11",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "2",
+          "gpu_uuid": "GPU-node-a-02-0000-0000-000000000000",
+          "metric": "gpu.sm_clock",
+          "unit": "MHz",
+          "definition": "dcgm:DCGM_FI_DEV_SM_CLOCK@1",
+          "value": "1410",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:3e797bebfc4fd9fe504869e99f20ec7775582b76961b5588ddc0c197aa92d4ed",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "2",
+          "gpu_uuid": "GPU-node-a-02-0000-0000-000000000000",
+          "metric": "gpu.temp",
+          "unit": "Cel",
+          "definition": "dcgm:DCGM_FI_DEV_GPU_TEMP@1",
+          "value": "63",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:3c7deb000bf0e0e0a7943c32bfe44ba64be84b48320729b8980efd0be6ec4fa4",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "2",
+          "gpu_uuid": "GPU-node-a-02-0000-0000-000000000000",
+          "metric": "gpu.util",
+          "unit": "%",
+          "definition": "dcgm:DCGM_FI_DEV_GPU_UTIL@1",
+          "value": "96",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:9ee9477c29e68bfa1b63e56a329424c9f331cfc7cba255e3a4f6acad2c0daacb",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "2",
+          "gpu_uuid": "GPU-node-a-02-0000-0000-000000000000",
+          "metric": "gpu.xid_last",
+          "unit": "code",
+          "definition": "dcgm:DCGM_FI_DEV_XID_ERRORS@1",
+          "value": "0",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:1eec0adf370e3a9dd1b6da0e575a17d6b116a4e0574d1c1d619635f07f28bc47",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "3",
+          "gpu_uuid": "GPU-node-a-03-0000-0000-000000000000",
+          "metric": "gpu.ecc_dbe_volatile",
+          "unit": "count",
+          "definition": "dcgm:DCGM_FI_DEV_ECC_DBE_VOL_TOTAL@1",
+          "value": "0",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:be811f8863ac2ff53490727b47e6c6a8df0816a37d9a54bde77da92d8dea9597",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "3",
+          "gpu_uuid": "GPU-node-a-03-0000-0000-000000000000",
+          "metric": "gpu.fb_free",
+          "unit": "MiB",
+          "definition": "dcgm:DCGM_FI_DEV_FB_FREE@1",
+          "value": "19968",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:47f5e461f79043b58ee2fff4ddf280c31a170450ca306c3eefc60d986acfc7c7",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "3",
+          "gpu_uuid": "GPU-node-a-03-0000-0000-000000000000",
+          "metric": "gpu.fb_reserved",
+          "unit": "MiB",
+          "definition": "dcgm:DCGM_FI_DEV_FB_RESERVED@1",
+          "value": "591",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:5a7b832860a1ca7d2a1add43d5b0e0675f65104292911ff056aef55fcd4f39f9",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "derived"
+          },
+          "node": "node-a",
+          "gpu": "3",
+          "gpu_uuid": "GPU-node-a-03-0000-0000-000000000000",
+          "metric": "gpu.fb_total",
+          "unit": "MiB",
+          "definition": "derived:fb_free+fb_used+fb_reserved@1",
+          "value": "81559",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:35954ae48c3db1b6fd4464da063054caeb6fca0b004f9b73d975d97955ca7c6b",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "3",
+          "gpu_uuid": "GPU-node-a-03-0000-0000-000000000000",
+          "metric": "gpu.fb_used",
+          "unit": "MiB",
+          "definition": "dcgm:DCGM_FI_DEV_FB_USED@1",
+          "value": "61000",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:2b3c8df322c4b05e38b29aeb7d9a0b6d66f3a6523412cd4e95cdce585ff6131b",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "3",
+          "gpu_uuid": "GPU-node-a-03-0000-0000-000000000000",
+          "metric": "gpu.mem_clock",
+          "unit": "MHz",
+          "definition": "dcgm:DCGM_FI_DEV_MEM_CLOCK@1",
+          "value": "2619",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:46666cbcd6b32b5b9a66ee42c15d4072d026acc3f8c358784900160ca1c1999f",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "3",
+          "gpu_uuid": "GPU-node-a-03-0000-0000-000000000000",
+          "metric": "gpu.mig_mode",
+          "unit": "bool",
+          "definition": "dcgm:label:GPU_I_ID-present@1",
+          "value": "0",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:531716da007363c1015a244cc04c33975ef4fca6a4661a0373fbf35bb913302d",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "3",
+          "gpu_uuid": "GPU-node-a-03-0000-0000-000000000000",
+          "metric": "gpu.model",
+          "unit": "label",
+          "definition": "dcgm:label:modelName@1",
+          "value": "NVIDIA H100 80GB HBM3",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:531716da007363c1015a244cc04c33975ef4fca6a4661a0373fbf35bb913302d",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "3",
+          "gpu_uuid": "GPU-node-a-03-0000-0000-000000000000",
+          "metric": "gpu.nvlink_bandwidth_total",
+          "unit": "count",
+          "definition": "dcgm:DCGM_FI_DEV_NVLINK_BANDWIDTH_TOTAL@1",
+          "value": "1000000",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:79016a56b6644f943e43357521290d5abb8c1a1f07a88716487a2af5a8bae3a8",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "3",
+          "gpu_uuid": "GPU-node-a-03-0000-0000-000000000000",
+          "metric": "gpu.pcie_replay",
+          "unit": "count",
+          "definition": "dcgm:DCGM_FI_DEV_PCIE_REPLAY_COUNTER@1",
+          "value": "0",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:0f81e349e29715542f0ab1133c29884f82f9877e9ccc8217f8dfbf8b1b3fcd1c",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "3",
+          "gpu_uuid": "GPU-node-a-03-0000-0000-000000000000",
+          "metric": "gpu.power",
+          "unit": "W",
+          "definition": "dcgm:DCGM_FI_DEV_POWER_USAGE@1",
+          "value": "690.325",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:9b49a7015ae6db5cfd79c8eb93fff2b4e25fa35fdb045eaf968d7fa6b4759bc0",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "3",
+          "gpu_uuid": "GPU-node-a-03-0000-0000-000000000000",
+          "metric": "gpu.power_limit",
+          "unit": "W",
+          "definition": "dcgm:DCGM_FI_DEV_ENFORCED_POWER_LIMIT@1",
+          "value": "700",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:34c9917ff5c84e5fc5b0cc91b73a53d918b1394030fcfb326ed10a910e431c1a",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "3",
+          "gpu_uuid": "GPU-node-a-03-0000-0000-000000000000",
+          "metric": "gpu.remapped_rows_uncorrectable",
+          "unit": "count",
+          "definition": "dcgm:DCGM_FI_DEV_UNCORRECTABLE_REMAPPED_ROWS@1",
+          "value": "0",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:7a788b58ca4746481e5c4e2204fe7a1944077f9c2017365eeecca5a92cc70eea",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "3",
+          "gpu_uuid": "GPU-node-a-03-0000-0000-000000000000",
+          "metric": "gpu.row_remap_failure",
+          "unit": "bool",
+          "definition": "dcgm:DCGM_FI_DEV_ROW_REMAP_FAILURE@1",
+          "value": "0",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:0512ca4439a1d39a268e8dcf2c77dc83baaa537b622526120eead010d3557562",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "3",
+          "gpu_uuid": "GPU-node-a-03-0000-0000-000000000000",
+          "metric": "gpu.sm_clock",
+          "unit": "MHz",
+          "definition": "dcgm:DCGM_FI_DEV_SM_CLOCK@1",
+          "value": "1980",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:531716da007363c1015a244cc04c33975ef4fca6a4661a0373fbf35bb913302d",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "3",
+          "gpu_uuid": "GPU-node-a-03-0000-0000-000000000000",
+          "metric": "gpu.temp",
+          "unit": "Cel",
+          "definition": "dcgm:DCGM_FI_DEV_GPU_TEMP@1",
+          "value": "64",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:9c051638db24ff3a7639d8d7ab96d97577e6f6623acdf286cf171848af7e6b8b",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "3",
+          "gpu_uuid": "GPU-node-a-03-0000-0000-000000000000",
+          "metric": "gpu.util",
+          "unit": "%",
+          "definition": "dcgm:DCGM_FI_DEV_GPU_UTIL@1",
+          "value": "96",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:44f481dc8adff5c308ec9951fc961dda10429ca225fae70977f844266e8556fd",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "3",
+          "gpu_uuid": "GPU-node-a-03-0000-0000-000000000000",
+          "metric": "gpu.xid_last",
+          "unit": "code",
+          "definition": "dcgm:DCGM_FI_DEV_XID_ERRORS@1",
+          "value": "0",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:5263c24237cdf9e6a45dc25c3da0e63087d5776c69db9ea7bccfe4094d7bf518",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "4",
+          "gpu_uuid": "GPU-node-a-04-0000-0000-000000000000",
+          "metric": "gpu.ecc_dbe_volatile",
+          "unit": "count",
+          "definition": "dcgm:DCGM_FI_DEV_ECC_DBE_VOL_TOTAL@1",
+          "value": "0",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:0ab4891bcb3fe38e4fda274d89bcafb0148582537af5251bb07bd58ae0f397b4",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "4",
+          "gpu_uuid": "GPU-node-a-04-0000-0000-000000000000",
+          "metric": "gpu.fb_free",
+          "unit": "MiB",
+          "definition": "dcgm:DCGM_FI_DEV_FB_FREE@1",
+          "value": "19968",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:0db3493da5a6034d5c2fe584c256a988bbd655a6251f0ca8b55a1f9a037fea17",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "4",
+          "gpu_uuid": "GPU-node-a-04-0000-0000-000000000000",
+          "metric": "gpu.fb_reserved",
+          "unit": "MiB",
+          "definition": "dcgm:DCGM_FI_DEV_FB_RESERVED@1",
+          "value": "591",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:037b5025d1d81a69f585856cad5e8b82fe4376ca8f5e73bf6ad26c80205d0a64",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "derived"
+          },
+          "node": "node-a",
+          "gpu": "4",
+          "gpu_uuid": "GPU-node-a-04-0000-0000-000000000000",
+          "metric": "gpu.fb_total",
+          "unit": "MiB",
+          "definition": "derived:fb_free+fb_used+fb_reserved@1",
+          "value": "81559",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:2951f8447f4faf91f862039ab5cfc314939feb77a06ade53cd07bd6e4dea4a12",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "4",
+          "gpu_uuid": "GPU-node-a-04-0000-0000-000000000000",
+          "metric": "gpu.fb_used",
+          "unit": "MiB",
+          "definition": "dcgm:DCGM_FI_DEV_FB_USED@1",
+          "value": "61000",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:e482684e0fd1e1f95176771cdae3a739ded3daa64174facaad83148186000227",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "4",
+          "gpu_uuid": "GPU-node-a-04-0000-0000-000000000000",
+          "metric": "gpu.mem_clock",
+          "unit": "MHz",
+          "definition": "dcgm:DCGM_FI_DEV_MEM_CLOCK@1",
+          "value": "2619",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:4d10f1f1d0098f79987b93c89deb4a3786251713bb599e6b47895712375cf7eb",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "4",
+          "gpu_uuid": "GPU-node-a-04-0000-0000-000000000000",
+          "metric": "gpu.mig_mode",
+          "unit": "bool",
+          "definition": "dcgm:label:GPU_I_ID-present@1",
+          "value": "0",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:abaab22a63667e44abd541136f55d8eba4b709abba5c8744fcf9caa2036f4a32",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "4",
+          "gpu_uuid": "GPU-node-a-04-0000-0000-000000000000",
+          "metric": "gpu.model",
+          "unit": "label",
+          "definition": "dcgm:label:modelName@1",
+          "value": "NVIDIA H100 80GB HBM3",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:abaab22a63667e44abd541136f55d8eba4b709abba5c8744fcf9caa2036f4a32",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "4",
+          "gpu_uuid": "GPU-node-a-04-0000-0000-000000000000",
+          "metric": "gpu.nvlink_bandwidth_total",
+          "unit": "count",
+          "definition": "dcgm:DCGM_FI_DEV_NVLINK_BANDWIDTH_TOTAL@1",
+          "value": "1000000",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:9202be1575a66c519ec989187ac9afb702ec26d49c5e32c5d157924df4798376",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "4",
+          "gpu_uuid": "GPU-node-a-04-0000-0000-000000000000",
+          "metric": "gpu.pcie_replay",
+          "unit": "count",
+          "definition": "dcgm:DCGM_FI_DEV_PCIE_REPLAY_COUNTER@1",
+          "value": "0",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:b690a376d9f3baa3ca979c3ab414fabc499985c1347e997b2aa3b6d63b5b92a5",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "4",
+          "gpu_uuid": "GPU-node-a-04-0000-0000-000000000000",
+          "metric": "gpu.power",
+          "unit": "W",
+          "definition": "dcgm:DCGM_FI_DEV_POWER_USAGE@1",
+          "value": "690.425",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:915bafce377c58d41375e6f0c750d6517c2a9c4ccbd8eebc4b47693c2e1247cf",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "4",
+          "gpu_uuid": "GPU-node-a-04-0000-0000-000000000000",
+          "metric": "gpu.power_limit",
+          "unit": "W",
+          "definition": "dcgm:DCGM_FI_DEV_ENFORCED_POWER_LIMIT@1",
+          "value": "700",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:0ab76d1f804d6c596b1df93dca2b8e39c7f8ebac9c8efb615d8bec44d6febd28",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "4",
+          "gpu_uuid": "GPU-node-a-04-0000-0000-000000000000",
+          "metric": "gpu.remapped_rows_uncorrectable",
+          "unit": "count",
+          "definition": "dcgm:DCGM_FI_DEV_UNCORRECTABLE_REMAPPED_ROWS@1",
+          "value": "0",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:d52012569ab448845cc9b91193d912a8e83df431abef8ad5aac8af61b7d940c7",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "4",
+          "gpu_uuid": "GPU-node-a-04-0000-0000-000000000000",
+          "metric": "gpu.row_remap_failure",
+          "unit": "bool",
+          "definition": "dcgm:DCGM_FI_DEV_ROW_REMAP_FAILURE@1",
+          "value": "0",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:d6ba5750741049a2de450287fd0303cd11c3814e9df6db0f4ca2a4aedb760843",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "4",
+          "gpu_uuid": "GPU-node-a-04-0000-0000-000000000000",
+          "metric": "gpu.sm_clock",
+          "unit": "MHz",
+          "definition": "dcgm:DCGM_FI_DEV_SM_CLOCK@1",
+          "value": "1980",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:abaab22a63667e44abd541136f55d8eba4b709abba5c8744fcf9caa2036f4a32",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "4",
+          "gpu_uuid": "GPU-node-a-04-0000-0000-000000000000",
+          "metric": "gpu.temp",
+          "unit": "Cel",
+          "definition": "dcgm:DCGM_FI_DEV_GPU_TEMP@1",
+          "value": "65",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:f9e6ca26251ec4753e3ec446988a84d85f1fc1ab0dfa01bc51dccea5d869bbc1",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "4",
+          "gpu_uuid": "GPU-node-a-04-0000-0000-000000000000",
+          "metric": "gpu.util",
+          "unit": "%",
+          "definition": "dcgm:DCGM_FI_DEV_GPU_UTIL@1",
+          "value": "96",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:420f437ccfeb304fa8960b1a58b6f19877a82b5c29ad16895bbb0cdc40f53846",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "4",
+          "gpu_uuid": "GPU-node-a-04-0000-0000-000000000000",
+          "metric": "gpu.xid_last",
+          "unit": "code",
+          "definition": "dcgm:DCGM_FI_DEV_XID_ERRORS@1",
+          "value": "0",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:7dcd8005ee55750aeb829e80ff7d1a1724bba18d59d67b800cdcb0387ac07159",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "5",
+          "gpu_uuid": "GPU-node-a-05-0000-0000-000000000000",
+          "metric": "gpu.ecc_dbe_volatile",
+          "unit": "count",
+          "definition": "dcgm:DCGM_FI_DEV_ECC_DBE_VOL_TOTAL@1",
+          "value": "0",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:20c2cae43983eff753db80fc8b6171aa6a2936f787a0ffcdd888889c9d607ba9",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "5",
+          "gpu_uuid": "GPU-node-a-05-0000-0000-000000000000",
+          "metric": "gpu.fb_free",
+          "unit": "MiB",
+          "definition": "dcgm:DCGM_FI_DEV_FB_FREE@1",
+          "value": "19968",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:b8c3d4d1029117822873a2e1d979fe81b4286817811291051d5e37b9e24e9465",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "5",
+          "gpu_uuid": "GPU-node-a-05-0000-0000-000000000000",
+          "metric": "gpu.fb_reserved",
+          "unit": "MiB",
+          "definition": "dcgm:DCGM_FI_DEV_FB_RESERVED@1",
+          "value": "591",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:3789c3652b58ca3ad857fa0f3663d1b1e03b2fea6c5626aa2d5258a362880773",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "derived"
+          },
+          "node": "node-a",
+          "gpu": "5",
+          "gpu_uuid": "GPU-node-a-05-0000-0000-000000000000",
+          "metric": "gpu.fb_total",
+          "unit": "MiB",
+          "definition": "derived:fb_free+fb_used+fb_reserved@1",
+          "value": "81559",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:72671ffbf8a15366cf2df91a3334279617249383c949707bc8c6f135d0ab76fb",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "5",
+          "gpu_uuid": "GPU-node-a-05-0000-0000-000000000000",
+          "metric": "gpu.fb_used",
+          "unit": "MiB",
+          "definition": "dcgm:DCGM_FI_DEV_FB_USED@1",
+          "value": "61000",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:b05f06f9d843490d5091f973e381118430e18184d840ecd6872764e51f2e3dfb",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "5",
+          "gpu_uuid": "GPU-node-a-05-0000-0000-000000000000",
+          "metric": "gpu.mem_clock",
+          "unit": "MHz",
+          "definition": "dcgm:DCGM_FI_DEV_MEM_CLOCK@1",
+          "value": "2619",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:055bacce3ae7d454ea78c20699ab547304049e3c97dc4753c38ec4ce1f611d2e",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "5",
+          "gpu_uuid": "GPU-node-a-05-0000-0000-000000000000",
+          "metric": "gpu.mig_mode",
+          "unit": "bool",
+          "definition": "dcgm:label:GPU_I_ID-present@1",
+          "value": "0",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:6ccebfef06da528d9107077c2b715e7afce3a181e201d7bacbb50542bd2ed99f",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "5",
+          "gpu_uuid": "GPU-node-a-05-0000-0000-000000000000",
+          "metric": "gpu.model",
+          "unit": "label",
+          "definition": "dcgm:label:modelName@1",
+          "value": "NVIDIA H100 80GB HBM3",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:6ccebfef06da528d9107077c2b715e7afce3a181e201d7bacbb50542bd2ed99f",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "5",
+          "gpu_uuid": "GPU-node-a-05-0000-0000-000000000000",
+          "metric": "gpu.nvlink_bandwidth_total",
+          "unit": "count",
+          "definition": "dcgm:DCGM_FI_DEV_NVLINK_BANDWIDTH_TOTAL@1",
+          "value": "1000000",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:1ca739abb7e54391707ae7c193d295824e8ed6c713735282c6dfe897feeb3a45",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "5",
+          "gpu_uuid": "GPU-node-a-05-0000-0000-000000000000",
+          "metric": "gpu.pcie_replay",
+          "unit": "count",
+          "definition": "dcgm:DCGM_FI_DEV_PCIE_REPLAY_COUNTER@1",
+          "value": "0",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:c151630ee0f486b68b13df5a9df5c27737a2f5b456b2f58b952805c237b1b86f",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "5",
+          "gpu_uuid": "GPU-node-a-05-0000-0000-000000000000",
+          "metric": "gpu.power",
+          "unit": "W",
+          "definition": "dcgm:DCGM_FI_DEV_POWER_USAGE@1",
+          "value": "690.525",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:88b11425b47f1657604de90994eadf225da1edc6557e0e4fb80d5491adb65541",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "5",
+          "gpu_uuid": "GPU-node-a-05-0000-0000-000000000000",
+          "metric": "gpu.power_limit",
+          "unit": "W",
+          "definition": "dcgm:DCGM_FI_DEV_ENFORCED_POWER_LIMIT@1",
+          "value": "700",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:d3be00a7df5edcea2eeea83436fd5d8fb575a5a6e669d93d88648ed48862b698",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "5",
+          "gpu_uuid": "GPU-node-a-05-0000-0000-000000000000",
+          "metric": "gpu.remapped_rows_uncorrectable",
+          "unit": "count",
+          "definition": "dcgm:DCGM_FI_DEV_UNCORRECTABLE_REMAPPED_ROWS@1",
+          "value": "0",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:9ce11169e6e4db6223e424c9978aacd9da2956d7d939a0ce3b56e4236784885c",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "5",
+          "gpu_uuid": "GPU-node-a-05-0000-0000-000000000000",
+          "metric": "gpu.row_remap_failure",
+          "unit": "bool",
+          "definition": "dcgm:DCGM_FI_DEV_ROW_REMAP_FAILURE@1",
+          "value": "0",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:ecc7231fa4ea0bf200b08e92950f52a5f56690a04b8fee748fb7166dd20f09f1",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "5",
+          "gpu_uuid": "GPU-node-a-05-0000-0000-000000000000",
+          "metric": "gpu.sm_clock",
+          "unit": "MHz",
+          "definition": "dcgm:DCGM_FI_DEV_SM_CLOCK@1",
+          "value": "1410",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:6ccebfef06da528d9107077c2b715e7afce3a181e201d7bacbb50542bd2ed99f",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "5",
+          "gpu_uuid": "GPU-node-a-05-0000-0000-000000000000",
+          "metric": "gpu.temp",
+          "unit": "Cel",
+          "definition": "dcgm:DCGM_FI_DEV_GPU_TEMP@1",
+          "value": "66",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:892ada26553e488e78bac1db2a59dc0715e36aa13e825ed0e04d356bba036f9b",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "5",
+          "gpu_uuid": "GPU-node-a-05-0000-0000-000000000000",
+          "metric": "gpu.util",
+          "unit": "%",
+          "definition": "dcgm:DCGM_FI_DEV_GPU_UTIL@1",
+          "value": "96",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:b13c57ec1ae433debec5c1824a807538314ddd257198929a178a6cae09055709",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "5",
+          "gpu_uuid": "GPU-node-a-05-0000-0000-000000000000",
+          "metric": "gpu.xid_last",
+          "unit": "code",
+          "definition": "dcgm:DCGM_FI_DEV_XID_ERRORS@1",
+          "value": "0",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:1c5c139f841e025764586173af028ca184f61bde2812e8e34c2dcf1964ea400e",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "6",
+          "gpu_uuid": "GPU-node-a-06-0000-0000-000000000000",
+          "metric": "gpu.ecc_dbe_volatile",
+          "unit": "count",
+          "definition": "dcgm:DCGM_FI_DEV_ECC_DBE_VOL_TOTAL@1",
+          "value": "0",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:480d2d5fa1b950e849eae3a97e45b567b83c7d55d42160d2ba7976d10b2d8f9f",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "6",
+          "gpu_uuid": "GPU-node-a-06-0000-0000-000000000000",
+          "metric": "gpu.fb_free",
+          "unit": "MiB",
+          "definition": "dcgm:DCGM_FI_DEV_FB_FREE@1",
+          "value": "19968",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:eaeb473d12f57d7726dbc9104f9715dad46bd1fe92bdcb0ea33cdb4f29b4ac29",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "6",
+          "gpu_uuid": "GPU-node-a-06-0000-0000-000000000000",
+          "metric": "gpu.fb_reserved",
+          "unit": "MiB",
+          "definition": "dcgm:DCGM_FI_DEV_FB_RESERVED@1",
+          "value": "591",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:cd32f44dd44c5bc113bcf1c60d0efa5228562dc694f53dcc86b7559c4374cee0",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "derived"
+          },
+          "node": "node-a",
+          "gpu": "6",
+          "gpu_uuid": "GPU-node-a-06-0000-0000-000000000000",
+          "metric": "gpu.fb_total",
+          "unit": "MiB",
+          "definition": "derived:fb_free+fb_used+fb_reserved@1",
+          "value": "81559",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:fbed16ea2bd77cb530bd23ccc5f1bf5de6c1555da22737a041024ef9db5e7226",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "6",
+          "gpu_uuid": "GPU-node-a-06-0000-0000-000000000000",
+          "metric": "gpu.fb_used",
+          "unit": "MiB",
+          "definition": "dcgm:DCGM_FI_DEV_FB_USED@1",
+          "value": "61000",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:c5c41a1ce5c104895fd84c21bcb3aff739ea1154297bbf6f64fab8fb8ab60289",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "6",
+          "gpu_uuid": "GPU-node-a-06-0000-0000-000000000000",
+          "metric": "gpu.mem_clock",
+          "unit": "MHz",
+          "definition": "dcgm:DCGM_FI_DEV_MEM_CLOCK@1",
+          "value": "2619",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:206db5bd391f96a7db0f1e2e3740e1576c84361ac77085d229eedcd23eabc6e6",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "6",
+          "gpu_uuid": "GPU-node-a-06-0000-0000-000000000000",
+          "metric": "gpu.mig_mode",
+          "unit": "bool",
+          "definition": "dcgm:label:GPU_I_ID-present@1",
+          "value": "0",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:5ba7aacc3a2f0487d0bc0a7b963ddb4c7a116b389b25250ec76335fb2d1d8bf0",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "6",
+          "gpu_uuid": "GPU-node-a-06-0000-0000-000000000000",
+          "metric": "gpu.model",
+          "unit": "label",
+          "definition": "dcgm:label:modelName@1",
+          "value": "NVIDIA H100 80GB HBM3",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:5ba7aacc3a2f0487d0bc0a7b963ddb4c7a116b389b25250ec76335fb2d1d8bf0",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "6",
+          "gpu_uuid": "GPU-node-a-06-0000-0000-000000000000",
+          "metric": "gpu.nvlink_bandwidth_total",
+          "unit": "count",
+          "definition": "dcgm:DCGM_FI_DEV_NVLINK_BANDWIDTH_TOTAL@1",
+          "value": "1000000",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:13ee45b68490df7ba23a2d0502aa1db3c69bc5f22c94bb1a9b513e54d56a61a9",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "6",
+          "gpu_uuid": "GPU-node-a-06-0000-0000-000000000000",
+          "metric": "gpu.pcie_replay",
+          "unit": "count",
+          "definition": "dcgm:DCGM_FI_DEV_PCIE_REPLAY_COUNTER@1",
+          "value": "0",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:e96a7ddec76e59479555e612db132ea043fa1800025bb12c67ee35ba68249024",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "6",
+          "gpu_uuid": "GPU-node-a-06-0000-0000-000000000000",
+          "metric": "gpu.power",
+          "unit": "W",
+          "definition": "dcgm:DCGM_FI_DEV_POWER_USAGE@1",
+          "value": "690.625",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:6e2035dfb7435e90b1de4306d02a30ca87d04151b2eaca531f80578f9b1aff0c",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "6",
+          "gpu_uuid": "GPU-node-a-06-0000-0000-000000000000",
+          "metric": "gpu.power_limit",
+          "unit": "W",
+          "definition": "dcgm:DCGM_FI_DEV_ENFORCED_POWER_LIMIT@1",
+          "value": "700",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:0815fbe0c1b64804517344400df29e7baec95007bd593fc01ede6dd68838db9b",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "6",
+          "gpu_uuid": "GPU-node-a-06-0000-0000-000000000000",
+          "metric": "gpu.remapped_rows_uncorrectable",
+          "unit": "count",
+          "definition": "dcgm:DCGM_FI_DEV_UNCORRECTABLE_REMAPPED_ROWS@1",
+          "value": "0",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:784b2c4fe5811cf680fc02d9fc45913cfe69903d6eb2a4bbfb2cd2dad280c284",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "6",
+          "gpu_uuid": "GPU-node-a-06-0000-0000-000000000000",
+          "metric": "gpu.row_remap_failure",
+          "unit": "bool",
+          "definition": "dcgm:DCGM_FI_DEV_ROW_REMAP_FAILURE@1",
+          "value": "0",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:59bd779c2e05245e5124bf0509b3941743dfa4fd886870ec140465a7d477fdd7",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "6",
+          "gpu_uuid": "GPU-node-a-06-0000-0000-000000000000",
+          "metric": "gpu.sm_clock",
+          "unit": "MHz",
+          "definition": "dcgm:DCGM_FI_DEV_SM_CLOCK@1",
+          "value": "1980",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:5ba7aacc3a2f0487d0bc0a7b963ddb4c7a116b389b25250ec76335fb2d1d8bf0",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "6",
+          "gpu_uuid": "GPU-node-a-06-0000-0000-000000000000",
+          "metric": "gpu.temp",
+          "unit": "Cel",
+          "definition": "dcgm:DCGM_FI_DEV_GPU_TEMP@1",
+          "value": "67",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:3e16171fdd9f2714ed900333e4372a18e8ab1577b374418443a4b12a59be55fd",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "6",
+          "gpu_uuid": "GPU-node-a-06-0000-0000-000000000000",
+          "metric": "gpu.util",
+          "unit": "%",
+          "definition": "dcgm:DCGM_FI_DEV_GPU_UTIL@1",
+          "value": "96",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:4f6a654a3d5193d9eead36692b0835ada1147c2c5fd6182f08fd1f093f05c00f",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "6",
+          "gpu_uuid": "GPU-node-a-06-0000-0000-000000000000",
+          "metric": "gpu.xid_last",
+          "unit": "code",
+          "definition": "dcgm:DCGM_FI_DEV_XID_ERRORS@1",
+          "value": "0",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:afb49fd4141023cd32c1f3b4e1260b1c1cc84b988f25a08cccd2ddd2ea8cc719",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "7",
+          "gpu_uuid": "GPU-node-a-07-0000-0000-000000000000",
+          "metric": "gpu.ecc_dbe_volatile",
+          "unit": "count",
+          "definition": "dcgm:DCGM_FI_DEV_ECC_DBE_VOL_TOTAL@1",
+          "value": "0",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:27c92db96f8b1f018c57b7b2cc903f53f05a20c987b7dc99b84ad869a769715f",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "7",
+          "gpu_uuid": "GPU-node-a-07-0000-0000-000000000000",
+          "metric": "gpu.fb_free",
+          "unit": "MiB",
+          "definition": "dcgm:DCGM_FI_DEV_FB_FREE@1",
+          "value": "19968",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:1164e3558dbde38e684fcb640a38d29d71de8c1b24ed98e439bae81fd085b7ab",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "7",
+          "gpu_uuid": "GPU-node-a-07-0000-0000-000000000000",
+          "metric": "gpu.fb_reserved",
+          "unit": "MiB",
+          "definition": "dcgm:DCGM_FI_DEV_FB_RESERVED@1",
+          "value": "591",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:0da7c8dab97158bb525947d7d27d00e05a2d65043cd14ce3587538df9a0a2a9b",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "derived"
+          },
+          "node": "node-a",
+          "gpu": "7",
+          "gpu_uuid": "GPU-node-a-07-0000-0000-000000000000",
+          "metric": "gpu.fb_total",
+          "unit": "MiB",
+          "definition": "derived:fb_free+fb_used+fb_reserved@1",
+          "value": "81559",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:dd95e79d612b5335c6c8bdfd215b4c97caa0cadbf8be80df35bac246f029d422",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "7",
+          "gpu_uuid": "GPU-node-a-07-0000-0000-000000000000",
+          "metric": "gpu.fb_used",
+          "unit": "MiB",
+          "definition": "dcgm:DCGM_FI_DEV_FB_USED@1",
+          "value": "61000",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:b3100846fa35df297ee9b21be2168b8315aa9fea21255f69bf59e2e5bf8e6077",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "7",
+          "gpu_uuid": "GPU-node-a-07-0000-0000-000000000000",
+          "metric": "gpu.mem_clock",
+          "unit": "MHz",
+          "definition": "dcgm:DCGM_FI_DEV_MEM_CLOCK@1",
+          "value": "2619",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:d6458b45a51befc7e23ea3e835ddcd0f0fe42fe5c541fa8c31627976a79cee06",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "7",
+          "gpu_uuid": "GPU-node-a-07-0000-0000-000000000000",
+          "metric": "gpu.mig_mode",
+          "unit": "bool",
+          "definition": "dcgm:label:GPU_I_ID-present@1",
+          "value": "0",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:a1154ea5d689a5992e8e91f2cda5f511f55aed23b149650084ca26e4ac115192",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "7",
+          "gpu_uuid": "GPU-node-a-07-0000-0000-000000000000",
+          "metric": "gpu.model",
+          "unit": "label",
+          "definition": "dcgm:label:modelName@1",
+          "value": "NVIDIA H100 80GB HBM3",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:a1154ea5d689a5992e8e91f2cda5f511f55aed23b149650084ca26e4ac115192",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "7",
+          "gpu_uuid": "GPU-node-a-07-0000-0000-000000000000",
+          "metric": "gpu.nvlink_bandwidth_total",
+          "unit": "count",
+          "definition": "dcgm:DCGM_FI_DEV_NVLINK_BANDWIDTH_TOTAL@1",
+          "value": "1000000",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:e61c71db0dc4d91ef072ec1f5144ec3328d53815c151c30b210c7b3c569c6128",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "7",
+          "gpu_uuid": "GPU-node-a-07-0000-0000-000000000000",
+          "metric": "gpu.pcie_replay",
+          "unit": "count",
+          "definition": "dcgm:DCGM_FI_DEV_PCIE_REPLAY_COUNTER@1",
+          "value": "0",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:1ab052b702aa2c41dc48e700e953fb428685266a0ded1116e9f4e8d7bd8021ee",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "7",
+          "gpu_uuid": "GPU-node-a-07-0000-0000-000000000000",
+          "metric": "gpu.power",
+          "unit": "W",
+          "definition": "dcgm:DCGM_FI_DEV_POWER_USAGE@1",
+          "value": "690.725",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:ae8ef6162e84a1073f8d138c980800cbf4b41f42bedb03dbc0b2163046c76dbc",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "7",
+          "gpu_uuid": "GPU-node-a-07-0000-0000-000000000000",
+          "metric": "gpu.power_limit",
+          "unit": "W",
+          "definition": "dcgm:DCGM_FI_DEV_ENFORCED_POWER_LIMIT@1",
+          "value": "700",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:b82483aaf55905048031aa6697de185003a65dfb8f1fb5347c5be2045b8c3bb3",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "7",
+          "gpu_uuid": "GPU-node-a-07-0000-0000-000000000000",
+          "metric": "gpu.remapped_rows_uncorrectable",
+          "unit": "count",
+          "definition": "dcgm:DCGM_FI_DEV_UNCORRECTABLE_REMAPPED_ROWS@1",
+          "value": "0",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:8b7a503437594bb788c0b96b43a1c19b591878b01e7b75d48a9c7cb695611975",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "7",
+          "gpu_uuid": "GPU-node-a-07-0000-0000-000000000000",
+          "metric": "gpu.row_remap_failure",
+          "unit": "bool",
+          "definition": "dcgm:DCGM_FI_DEV_ROW_REMAP_FAILURE@1",
+          "value": "0",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:9b3e24e329070fab6cbe8d4b8bbb65e66a5ecabc11d2f5b2b890ce030b1b3308",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "7",
+          "gpu_uuid": "GPU-node-a-07-0000-0000-000000000000",
+          "metric": "gpu.sm_clock",
+          "unit": "MHz",
+          "definition": "dcgm:DCGM_FI_DEV_SM_CLOCK@1",
+          "value": "1980",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:a1154ea5d689a5992e8e91f2cda5f511f55aed23b149650084ca26e4ac115192",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "7",
+          "gpu_uuid": "GPU-node-a-07-0000-0000-000000000000",
+          "metric": "gpu.temp",
+          "unit": "Cel",
+          "definition": "dcgm:DCGM_FI_DEV_GPU_TEMP@1",
+          "value": "68",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:dc54a4155b0a1d7e0a5758e87f8bb9c4a2e932a12606ba7a78d03e5cc83ee01b",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "7",
+          "gpu_uuid": "GPU-node-a-07-0000-0000-000000000000",
+          "metric": "gpu.util",
+          "unit": "%",
+          "definition": "dcgm:DCGM_FI_DEV_GPU_UTIL@1",
+          "value": "96",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:9909b76701c49c4f5beb6d8a85246268a5b73809ec419e004577ba099e68d451",
+          "extra": {}
+        },
+        {
+          "schema": "cem.observation/1",
+          "source": {
+            "adapter": "dcgm-prometheus",
+            "adapter_version": "0.1.0",
+            "class": "guest-observed"
+          },
+          "node": "node-a",
+          "gpu": "7",
+          "gpu_uuid": "GPU-node-a-07-0000-0000-000000000000",
+          "metric": "gpu.xid_last",
+          "unit": "code",
+          "definition": "dcgm:DCGM_FI_DEV_XID_ERRORS@1",
+          "value": "0",
+          "observed_at": "2026-10-16T00:00:00Z",
+          "raw_digest": "sha256:16dde05d42eca7e0e26fcd39611cd7a535de12672535748eda4c1157a586defe",
+          "extra": {}
+        }
+      ]
+    },
+    "evaluation": {
+      "schema": "cem.evaluation/1",
+      "engine": "cem-eval/1",
+      "profile": {
+        "id": "example-provider-x-h100-reservation",
+        "version": "1",
+        "digest": "sha256:693d69dbe942cb9319b0c7628d48b650758b895f463da929a1bed679c1999fa1"
+      },
+      "window": {
+        "start": "2026-10-16T00:00:00Z",
+        "end": "2026-10-16T00:01:00Z"
+      },
+      "sampling": {
+        "interval_seconds": 60,
+        "expected_slots_per_node": 1
+      },
+      "compatibility": {
+        "status": "compatible",
+        "reasons": [],
+        "supported_profile": "h100-sxm-8x-dedicated",
+        "observed_models": [
+          "NVIDIA H100 80GB HBM3"
+        ]
+      },
+      "coverage": {
+        "node-a": {
+          "expected": 1,
+          "received": 1,
+          "gaps": []
+        }
+      },
+      "results": [
+        {
+          "expectation_id": "gpu-count",
+          "rule": "gpu_count_eq",
+          "params": {
+            "count": 8
+          },
+          "origin": "imported-from-contract",
+          "status": "matched",
+          "reason": null,
+          "coverage": "1",
+          "min_coverage": "0.99",
+          "mismatch_count": 0,
+          "mismatches": [],
+          "conflict_count": 0,
+          "conflicts": [],
+          "inputs": {
+            "count": 8,
+            "root": "sha256:68885f03c1c78befcbd5f2c167cae94c30db97c77d706f206b07455019f33405"
+          },
+          "source_classes": [
+            "guest-observed"
+          ]
+        },
+        {
+          "expectation_id": "gpu-model",
+          "rule": "gpu_model_in",
+          "params": {
+            "models": [
+              "NVIDIA H100 80GB HBM3"
+            ]
+          },
+          "origin": "imported-from-contract",
+          "status": "matched",
+          "reason": null,
+          "coverage": "1",
+          "min_coverage": "0.99",
+          "mismatch_count": 0,
+          "mismatches": [],
+          "conflict_count": 0,
+          "conflicts": [],
+          "inputs": {
+            "count": 8,
+            "root": "sha256:68885f03c1c78befcbd5f2c167cae94c30db97c77d706f206b07455019f33405"
+          },
+          "source_classes": [
+            "guest-observed"
+          ]
+        },
+        {
+          "expectation_id": "no-mig",
+          "rule": "mig_disabled",
+          "params": {},
+          "origin": "customer-entered",
+          "status": "matched",
+          "reason": null,
+          "coverage": "1",
+          "min_coverage": "0.99",
+          "mismatch_count": 0,
+          "mismatches": [],
+          "conflict_count": 0,
+          "conflicts": [],
+          "inputs": {
+            "count": 8,
+            "root": "sha256:7bad687d764c70f7805b2c3ac8e84e50ba0a1e34cac8cb148a817d50251e5680"
+          },
+          "source_classes": [
+            "guest-observed"
+          ]
+        },
+        {
+          "expectation_id": "fb-total",
+          "rule": "min_value",
+          "params": {
+            "metric": "gpu.fb_total",
+            "min": "81559"
+          },
+          "origin": "vendor-template",
+          "status": "matched",
+          "reason": null,
+          "coverage": "1",
+          "min_coverage": "0.99",
+          "mismatch_count": 0,
+          "mismatches": [],
+          "conflict_count": 0,
+          "conflicts": [],
+          "inputs": {
+            "count": 8,
+            "root": "sha256:c3426b45ccdc61814ce7646e3b19f799956ce037e3d873e9c5ce527e95de409d"
+          },
+          "source_classes": [
+            "derived"
+          ]
+        },
+        {
+          "expectation_id": "power-limit",
+          "rule": "min_value",
+          "params": {
+            "metric": "gpu.power_limit",
+            "min": "700"
+          },
+          "origin": "vendor-template",
+          "status": "matched",
+          "reason": null,
+          "coverage": "1",
+          "min_coverage": "0.99",
+          "mismatch_count": 0,
+          "mismatches": [],
+          "conflict_count": 0,
+          "conflicts": [],
+          "inputs": {
+            "count": 8,
+            "root": "sha256:c2d118d1d7bf9e8d4c72e81741bfcef5401141d788ffde646db1a0a591598ed2"
+          },
+          "source_classes": [
+            "guest-observed"
+          ]
+        },
+        {
+          "expectation_id": "sm-clock-busy",
+          "rule": "min_percentile",
+          "params": {
+            "metric": "gpu.sm_clock",
+            "percentile": 50,
+            "min": "1700",
+            "when": {
+              "metric": "gpu.util",
+              "gte": "80"
+            }
+          },
+          "origin": "customer-entered",
+          "status": "potential_discrepancy",
+          "reason": null,
+          "coverage": "1",
+          "min_coverage": "0.99",
+          "mismatch_count": 2,
+          "mismatches": [
+            {
+              "node": "node-a",
+              "gpu": "2",
+              "gpu_uuid": "GPU-node-a-02-0000-0000-000000000000",
+              "at": null,
+              "metric": "gpu.sm_clock.p50",
+              "value": "1410",
+              "n": 1
+            },
+            {
+              "node": "node-a",
+              "gpu": "5",
+              "gpu_uuid": "GPU-node-a-05-0000-0000-000000000000",
+              "at": null,
+              "metric": "gpu.sm_clock.p50",
+              "value": "1410",
+              "n": 1
+            }
+          ],
+          "conflict_count": 0,
+          "conflicts": [],
+          "inputs": {
+            "count": 16,
+            "root": "sha256:fb4784d1981c6a4d115c9154ac9f788c657f81d23c432abe0a867a9f3b413873"
+          },
+          "source_classes": [
+            "guest-observed"
+          ]
+        },
+        {
+          "expectation_id": "no-xid",
+          "rule": "no_nonzero",
+          "params": {
+            "metric": "gpu.xid_last"
+          },
+          "origin": "customer-entered",
+          "status": "matched",
+          "reason": null,
+          "coverage": "1",
+          "min_coverage": "0.99",
+          "mismatch_count": 0,
+          "mismatches": [],
+          "conflict_count": 0,
+          "conflicts": [],
+          "inputs": {
+            "count": 8,
+            "root": "sha256:1e67c80d825f92b0ae6e78e829f9eeed957ffadaac65bad1a0fe48911f2ce486"
+          },
+          "source_classes": [
+            "guest-observed"
+          ]
+        },
+        {
+          "expectation_id": "no-dbe",
+          "rule": "counter_increase_max",
+          "params": {
+            "metric": "gpu.ecc_dbe_volatile",
+            "max": "0"
+          },
+          "origin": "customer-entered",
+          "status": "matched",
+          "reason": null,
+          "coverage": "1",
+          "min_coverage": "0.99",
+          "mismatch_count": 0,
+          "mismatches": [],
+          "conflict_count": 0,
+          "conflicts": [],
+          "inputs": {
+            "count": 8,
+            "root": "sha256:43c4c3458f73707fd6d30c26b5bb287ae4eb6f9e3d77ac0c2d99bd28c998b0c5"
+          },
+          "source_classes": [
+            "guest-observed"
+          ]
+        },
+        {
+          "expectation_id": "no-row-remap-failure",
+          "rule": "no_nonzero",
+          "params": {
+            "metric": "gpu.row_remap_failure"
+          },
+          "origin": "vendor-template",
+          "status": "matched",
+          "reason": null,
+          "coverage": "1",
+          "min_coverage": "0.99",
+          "mismatch_count": 0,
+          "mismatches": [],
+          "conflict_count": 0,
+          "conflicts": [],
+          "inputs": {
+            "count": 8,
+            "root": "sha256:2c177b2205add7b9b96540e10b8447d683c25bc89d2563c6e548c5870fb60eca"
+          },
+          "source_classes": [
+            "guest-observed"
+          ]
+        },
+        {
+          "expectation_id": "heartbeat",
+          "rule": "sample_coverage_min",
+          "params": {},
+          "origin": "customer-entered",
+          "status": "matched",
+          "reason": null,
+          "coverage": "1",
+          "min_coverage": "0.99",
+          "mismatch_count": 0,
+          "mismatches": [],
+          "conflict_count": 0,
+          "conflicts": [],
+          "inputs": {
+            "count": 145,
+            "root": "sha256:8319836a393a2fd36e7ed86bcc032110ea547c9e885eecdd0d9f4fccd3396111"
+          },
+          "source_classes": [
+            "derived",
+            "guest-observed"
+          ]
+        }
+      ],
+      "summary": {
+        "matched": 9,
+        "potential_discrepancy": 1,
+        "unobserved": 0,
+        "indeterminate": 0
+      }
+    },
+    "source_classes": [
+      "derived",
+      "guest-observed"
+    ],
+    "limitations": [
+      "Guest-observed inputs: a customer-controlled agent cannot see facts unavailable to the guest or defeat a malicious host.",
+      "The signature shows which collector key produced this bundle. It does not show that sources were truthful or that a provider fulfilled a contract.",
+      "Missing evidence is reported as unobserved, never as matched.",
+      "A potential discrepancy is not a finding of breach, fault or causation.",
+      "The local chain can be rewritten by an attacker with root on the collector unless earlier bundle ids were checkpointed outside it.",
+      "Sees only what DCGM reports to the guest; cannot detect host-side substitution or a malicious hypervisor.",
+      "No multi-node fabric, external storage or network quality.",
+      "MIG is detected from exporter labels only; MIG-based capacity is outside the supported profile."
+    ],
+    "prev": null
+  },
+  "signature": {
+    "alg": "ed25519",
+    "key_id": "ed25519:fc27923b8cbdaa88c3d7a960897a94f6ca0661e442e67973729dbf60d0481666",
+    "value": "C0tByYFMtkP/oqvy+ZyRu7uy76ElQroktC6GX7lEGNz8xTA+3TrNUlXivXdT1uNriaPm/qddu5fUhuhrsoAsDA=="
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "about": "Four slots, slot 1 missing. MIG labels, a GPU reporting two models (hardware incompatible), XID and ECC faults that calibrated rules must not judge.",
+  "profile": "../profile.json",
+  "scrapes": [
+    {
+      "file": "scrape-00-node-a-2026-10-16T000000Z.prom",
+      "observed_at": "2026-10-16T00:00:00Z",
+      "node_hint": null
+    },
+    {
+      "file": "scrape-01-node-a-2026-10-16T000200Z.prom",
+      "observed_at": "2026-10-16T00:02:00Z",
+      "node_hint": null
+    },
+    {
+      "file": "scrape-02-node-a-2026-10-16T000300Z.prom",
+      "observed_at": "2026-10-16T00:03:00Z",
+      "node_hint": null
+    }
+  ],
+  "window": {
+    "start": "2026-10-16T00:00:00Z",
+    "end": "2026-10-16T00:04:00Z"
+  },
+  "first_sample_line": "DCGM_FI_DEV_SM_CLOCK{gpu=\"0\",UUID=\"GPU-node-a-00-0000-0000-000000000000\",pci_bus_id=\"00000000:18:00.0\",device=\"nvidia0\",modelName=\"NVIDIA H100 80GB HBM3\",Hostname=\"node-a\",DCGM_FI_DRIVER_VERSION=\"550.90.07\",GPU_I_PROFILE=\"1g.10gb\",GPU_I_ID=\"1\"} 1980",
+  "first_sample_raw_digest": "sha256:32600fe91747ac2b16015864de6bf8e79cdf0d7a947c4eea4828b5f2f914cc11",
+  "observation_count_all_scrapes": 435,
+  "observation_count_in_scope": 435,
+  "first_in_scope_observation_digest": "sha256:cb32f2071e0579d9aac9c98f525fd7b3df35526653d546c78149ea65adf2f567",
+  "in_scope_observations_root": "sha256:b9db6915842cd0f113c79fd15f1f16926b5dd56d4d7f1cf3ed004dcd37906f4a",
+  "evaluation_canonical_sha256": "c2480a35389fe0be0707bccbc0b6d2b873c72364faf685a89ab7dfe281e8aaef",
+  "summary": {
+    "matched": 0,
+    "potential_discrepancy": 1,
+    "unobserved": 2,
+    "indeterminate": 7
+  }
+}

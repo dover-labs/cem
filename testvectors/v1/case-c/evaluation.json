@@ -1,0 +1,322 @@
+{
+  "schema": "cem.evaluation/1",
+  "engine": "cem-eval/1",
+  "profile": {
+    "id": "example-provider-x-h100-reservation",
+    "version": "1",
+    "digest": "sha256:693d69dbe942cb9319b0c7628d48b650758b895f463da929a1bed679c1999fa1"
+  },
+  "window": {
+    "start": "2026-10-16T00:00:00Z",
+    "end": "2026-10-16T00:04:00Z"
+  },
+  "sampling": {
+    "interval_seconds": 60,
+    "expected_slots_per_node": 4
+  },
+  "compatibility": {
+    "status": "compatible",
+    "reasons": [],
+    "supported_profile": "h100-sxm-8x-dedicated",
+    "observed_models": [
+      "NVIDIA H100 80GB HBM3"
+    ]
+  },
+  "coverage": {
+    "node-a": {
+      "expected": 4,
+      "received": 3,
+      "gaps": [
+        [
+          "2026-10-16T00:01:00Z",
+          "2026-10-16T00:02:00Z"
+        ]
+      ]
+    }
+  },
+  "results": [
+    {
+      "expectation_id": "gpu-count",
+      "rule": "gpu_count_eq",
+      "params": {
+        "count": 8
+      },
+      "origin": "imported-from-contract",
+      "status": "unobserved",
+      "reason": "coverage_below_minimum",
+      "coverage": "0.75",
+      "min_coverage": "0.99",
+      "mismatch_count": 0,
+      "mismatches": [],
+      "conflict_count": 0,
+      "conflicts": [],
+      "inputs": {
+        "count": 24,
+        "root": "sha256:75d8441b09e68b604f422d35215aa9754a1f1cafe39251e9139c8bbe28b29e6f"
+      },
+      "source_classes": [
+        "guest-observed"
+      ]
+    },
+    {
+      "expectation_id": "gpu-model",
+      "rule": "gpu_model_in",
+      "params": {
+        "models": [
+          "NVIDIA H100 80GB HBM3"
+        ]
+      },
+      "origin": "imported-from-contract",
+      "status": "unobserved",
+      "reason": "coverage_below_minimum",
+      "coverage": "0.75",
+      "min_coverage": "0.99",
+      "mismatch_count": 0,
+      "mismatches": [],
+      "conflict_count": 0,
+      "conflicts": [],
+      "inputs": {
+        "count": 24,
+        "root": "sha256:75d8441b09e68b604f422d35215aa9754a1f1cafe39251e9139c8bbe28b29e6f"
+      },
+      "source_classes": [
+        "guest-observed"
+      ]
+    },
+    {
+      "expectation_id": "no-mig",
+      "rule": "mig_disabled",
+      "params": {},
+      "origin": "customer-entered",
+      "status": "unobserved",
+      "reason": "coverage_below_minimum",
+      "coverage": "0.75",
+      "min_coverage": "0.99",
+      "mismatch_count": 0,
+      "mismatches": [],
+      "conflict_count": 0,
+      "conflicts": [],
+      "inputs": {
+        "count": 24,
+        "root": "sha256:67b0c668bfd63438370d52693e76df8b2bf284b7cf37d18258895c5fc5d3558e"
+      },
+      "source_classes": [
+        "guest-observed"
+      ]
+    },
+    {
+      "expectation_id": "fb-total",
+      "rule": "min_value",
+      "params": {
+        "metric": "gpu.fb_total",
+        "min": "81559"
+      },
+      "origin": "vendor-template",
+      "status": "unobserved",
+      "reason": "coverage_below_minimum",
+      "coverage": "0.75",
+      "min_coverage": "0.99",
+      "mismatch_count": 0,
+      "mismatches": [],
+      "conflict_count": 0,
+      "conflicts": [],
+      "inputs": {
+        "count": 24,
+        "root": "sha256:082a95c649a3210e7bdb3c8c15438a216caad41893592ddec74631a87c7a2068"
+      },
+      "source_classes": [
+        "derived"
+      ]
+    },
+    {
+      "expectation_id": "power-limit",
+      "rule": "min_value",
+      "params": {
+        "metric": "gpu.power_limit",
+        "min": "700"
+      },
+      "origin": "vendor-template",
+      "status": "unobserved",
+      "reason": "coverage_below_minimum",
+      "coverage": "0.75",
+      "min_coverage": "0.99",
+      "mismatch_count": 0,
+      "mismatches": [],
+      "conflict_count": 0,
+      "conflicts": [],
+      "inputs": {
+        "count": 24,
+        "root": "sha256:d7d84cf644fb5689d1ef489bcc25956ee5491192a845a988bd41c4b6ed3cabe0"
+      },
+      "source_classes": [
+        "guest-observed"
+      ]
+    },
+    {
+      "expectation_id": "sm-clock-busy",
+      "rule": "min_percentile",
+      "params": {
+        "metric": "gpu.sm_clock",
+        "percentile": 50,
+        "min": "1700",
+        "when": {
+          "metric": "gpu.util",
+          "gte": "80"
+        }
+      },
+      "origin": "customer-entered",
+      "status": "potential_discrepancy",
+      "reason": null,
+      "coverage": "0.75",
+      "min_coverage": "0.99",
+      "mismatch_count": 2,
+      "mismatches": [
+        {
+          "node": "node-a",
+          "gpu": "2",
+          "gpu_uuid": "GPU-node-a-02-0000-0000-000000000000",
+          "at": null,
+          "metric": "gpu.sm_clock.p50",
+          "value": "1410",
+          "n": 3
+        },
+        {
+          "node": "node-a",
+          "gpu": "5",
+          "gpu_uuid": "GPU-node-a-05-0000-0000-000000000000",
+          "at": null,
+          "metric": "gpu.sm_clock.p50",
+          "value": "1410",
+          "n": 3
+        }
+      ],
+      "conflict_count": 0,
+      "conflicts": [],
+      "inputs": {
+        "count": 48,
+        "root": "sha256:ebe5fb01447cce317806bbf6c242c7551a1fe86fbb9b5a385ce5df9a331f3e80"
+      },
+      "source_classes": [
+        "guest-observed"
+      ]
+    },
+    {
+      "expectation_id": "no-xid",
+      "rule": "no_nonzero",
+      "params": {
+        "metric": "gpu.xid_last"
+      },
+      "origin": "customer-entered",
+      "status": "potential_discrepancy",
+      "reason": null,
+      "coverage": "0.75",
+      "min_coverage": "0.99",
+      "mismatch_count": 1,
+      "mismatches": [
+        {
+          "node": "node-a",
+          "gpu": "3",
+          "gpu_uuid": "GPU-node-a-03-0000-0000-000000000000",
+          "at": "2026-10-16T00:03:00Z",
+          "metric": "gpu.xid_last",
+          "value": "79",
+          "n": null
+        }
+      ],
+      "conflict_count": 0,
+      "conflicts": [],
+      "inputs": {
+        "count": 24,
+        "root": "sha256:9b5924b4f7fcf5f044b0a6a322c89227bc18960c25f1bc6c5cb26f3cfbd93314"
+      },
+      "source_classes": [
+        "guest-observed"
+      ]
+    },
+    {
+      "expectation_id": "no-dbe",
+      "rule": "counter_increase_max",
+      "params": {
+        "metric": "gpu.ecc_dbe_volatile",
+        "max": "0"
+      },
+      "origin": "customer-entered",
+      "status": "potential_discrepancy",
+      "reason": null,
+      "coverage": "0.75",
+      "min_coverage": "0.99",
+      "mismatch_count": 1,
+      "mismatches": [
+        {
+          "node": "node-a",
+          "gpu": "6",
+          "gpu_uuid": "GPU-node-a-06-0000-0000-000000000000",
+          "at": null,
+          "metric": "gpu.ecc_dbe_volatile.increase",
+          "value": "1",
+          "n": 3
+        }
+      ],
+      "conflict_count": 0,
+      "conflicts": [],
+      "inputs": {
+        "count": 24,
+        "root": "sha256:93d96d2ef0259752e127c7bee1abc5ab2695e387aeb373cb67f4ebdb14ac2e70"
+      },
+      "source_classes": [
+        "guest-observed"
+      ]
+    },
+    {
+      "expectation_id": "no-row-remap-failure",
+      "rule": "no_nonzero",
+      "params": {
+        "metric": "gpu.row_remap_failure"
+      },
+      "origin": "vendor-template",
+      "status": "unobserved",
+      "reason": "coverage_below_minimum",
+      "coverage": "0.75",
+      "min_coverage": "0.99",
+      "mismatch_count": 0,
+      "mismatches": [],
+      "conflict_count": 0,
+      "conflicts": [],
+      "inputs": {
+        "count": 24,
+        "root": "sha256:afa0eeacbab1b8dca2aa559bb6de76a73189a6a44341bedda65f701bc5b39ba1"
+      },
+      "source_classes": [
+        "guest-observed"
+      ]
+    },
+    {
+      "expectation_id": "heartbeat",
+      "rule": "sample_coverage_min",
+      "params": {},
+      "origin": "customer-entered",
+      "status": "unobserved",
+      "reason": "coverage_below_minimum",
+      "coverage": "0.75",
+      "min_coverage": "0.99",
+      "mismatch_count": 0,
+      "mismatches": [],
+      "conflict_count": 0,
+      "conflicts": [],
+      "inputs": {
+        "count": 435,
+        "root": "sha256:3c789c6da3943055913c00677899916eab2d18bb8f6768cffcea38c5e46b289c"
+      },
+      "source_classes": [
+        "derived",
+        "guest-observed"
+      ]
+    }
+  ],
+  "summary": {
+    "matched": 0,
+    "potential_discrepancy": 3,
+    "unobserved": 7,
+    "indeterminate": 0
+  }
+}

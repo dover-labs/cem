@@ -1,0 +1,15 @@
+# id	expected_slots	observed_slots	window_secs	gpu_count	model_mode	mig_gpu0	xid_gpu0	dbe_start	dbe_end	sm_clk	gpu_util	pwr_w	fb_mib	exp_rules_9	exp_window	exp_matched	exp_pd	exp_ind	exp_unobs
+# model_mode: 0=all H100, 1=all A100 (mismatch), 2=mixed H100+A100 (conflict), 3=unobserved (missing model)
+# exp_rules_9 order: gpu-count,gpu-model,no-mig,no-xid,no-dbe,sm-clock-busy,power-limit,fb-total,heartbeat-coverage
+01_healthy_8xh100	4	4	3600	8	0	0	0	0	0	1830	92	700	81559	matched,matched,matched,matched,matched,matched,matched,matched,matched	matched	28800	0	0	0
+02_sm_clock_cap	4	4	3600	8	0	0	0	0	0	1100	92	700	81559	matched,matched,matched,matched,matched,potential_discrepancy,matched,matched,matched	potential_discrepancy	0	28800	0	0
+03_xid_fault	4	4	3600	8	0	0	79	0	0	1830	92	700	81559	matched,matched,matched,potential_discrepancy,matched,matched,matched,matched,matched	potential_discrepancy	0	28800	0	0
+04_ecc_dbe_growth	4	4	3600	8	0	0	0	0	2	1830	92	700	81559	matched,matched,matched,matched,potential_discrepancy,matched,matched,matched,matched	potential_discrepancy	0	28800	0	0
+05_ecc_dbe_static_nonzero	4	4	3600	8	0	0	0	2	2	1830	92	700	81559	matched,matched,matched,matched,matched,matched,matched,matched,matched	matched	28800	0	0	0
+06_mig_enabled	4	4	3600	8	0	1	0	0	0	1830	92	700	81559	matched,matched,potential_discrepancy,matched,matched,matched,matched,matched,matched	potential_discrepancy	0	28800	0	0
+07_power_limit_cap	4	4	3600	8	0	0	0	0	0	1830	92	500	81559	matched,matched,matched,matched,matched,matched,potential_discrepancy,matched,matched	potential_discrepancy	0	28800	0	0
+08_hbm_shortfall	4	4	3600	8	0	0	0	0	0	1830	92	700	40960	matched,matched,matched,matched,matched,matched,matched,potential_discrepancy,matched	potential_discrepancy	0	28800	0	0
+09_heartbeat_dropout	4	3	3600	8	0	0	0	0	0	1830	92	700	81559	matched,matched,matched,matched,matched,matched,matched,matched,potential_discrepancy	potential_discrepancy	0	28800	0	0
+10_wrong_gpu_model	4	4	3600	8	1	0	0	0	0	1830	92	700	81559	matched,potential_discrepancy,matched,matched,matched,indeterminate,matched,matched,matched	potential_discrepancy	0	28800	0	0
+11_mixed_model_conflict	4	4	3600	8	2	0	0	0	0	1830	92	700	81559	matched,indeterminate,matched,matched,matched,indeterminate,matched,matched,matched	indeterminate	0	0	28800	0
+12_idle_unobserved_clocks	4	4	3600	8	0	0	0	0	0	1830	10	700	81559	matched,matched,matched,matched,matched,unobserved,matched,matched,matched	unobserved	0	0	0	28800

@@ -1,0 +1,10 @@
+[package]
+name = "cem-core"
+version = "1.0.0-rc1"
+edition = "2021"
+license = "Apache-2.0"
+description = "Compute Evidence Middleware (CEM): cem-eval/1 4-status evaluator and cem-unit/1 Matched GPU-Seconds unit."
+
+[lib]
+name = "cem_core"
+path = "src/lib.rs"

@@ -1,0 +1,32 @@
+{
+  "about": "One slot, two GPUs clock-capped. Includes a signed bundle.",
+  "profile": "../profile.json",
+  "scrapes": [
+    {
+      "file": "scrape-00-node-a-2026-10-16T000000Z.prom",
+      "observed_at": "2026-10-16T00:00:00Z",
+      "node_hint": null
+    }
+  ],
+  "window": {
+    "start": "2026-10-16T00:00:00Z",
+    "end": "2026-10-16T00:01:00Z"
+  },
+  "first_sample_line": "DCGM_FI_DEV_SM_CLOCK{gpu=\"0\",UUID=\"GPU-node-a-00-0000-0000-000000000000\",pci_bus_id=\"00000000:18:00.0\",device=\"nvidia0\",modelName=\"NVIDIA H100 80GB HBM3\",Hostname=\"node-a\",DCGM_FI_DRIVER_VERSION=\"550.90.07\"} 1980",
+  "first_sample_raw_digest": "sha256:21404ab021b6773716df94ed69210b73faf9d82834d4e01e4549a8810366d14b",
+  "observation_count_all_scrapes": 145,
+  "observation_count_in_scope": 145,
+  "first_in_scope_observation_digest": "sha256:cd24c93f8a5f98b954f4ee9620338f65b7d68c58ccd881e4d34275f4d2a5bea2",
+  "in_scope_observations_root": "sha256:8319836a393a2fd36e7ed86bcc032110ea547c9e885eecdd0d9f4fccd3396111",
+  "evaluation_canonical_sha256": "1f0f57549439b3563503ee5c8f9636f650c88342dc1fad60676b30c14e1322a6",
+  "summary": {
+    "matched": 9,
+    "potential_discrepancy": 1,
+    "unobserved": 0,
+    "indeterminate": 0
+  },
+  "created_at": "2026-10-16T00:01:00Z",
+  "collector_id": "collector-test",
+  "bundle_id": "sha256:413ad8628304a8340f3064f2d62733e73f6098f1e91ce4ba6d2a679c4faaf991",
+  "signature_b64": "C0tByYFMtkP/oqvy+ZyRu7uy76ElQroktC6GX7lEGNz8xTA+3TrNUlXivXdT1uNriaPm/qddu5fUhuhrsoAsDA=="
+}

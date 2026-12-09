@@ -1,0 +1,24 @@
+{
+  "schema": "cem.profile/1",
+  "profile_id": "example-provider-x-h100-reservation",
+  "version": "1",
+  "approved_by": "infra-owner@example.com",
+  "scope": {
+    "provider_alias": "provider-x",
+    "supported_profile": "h100-sxm-8x-dedicated",
+    "nodes": ["node-a"]
+  },
+  "sampling": {"interval_seconds": 60, "min_coverage": "0.99"},
+  "expectations": [
+    {"id": "gpu-count", "rule": "gpu_count_eq", "params": {"count": 8}, "origin": "imported-from-contract", "ref": "Order form, item 1: 8x H100 SXM per node"},
+    {"id": "gpu-model", "rule": "gpu_model_in", "params": {"models": ["NVIDIA H100 80GB HBM3"]}, "origin": "imported-from-contract", "ref": "Order form, item 1"},
+    {"id": "no-mig", "rule": "mig_disabled", "params": {}, "origin": "customer-entered", "note": "Dedicated GPUs, no partitioning"},
+    {"id": "fb-total", "rule": "min_value", "params": {"metric": "gpu.fb_total", "min": "81559"}, "origin": "vendor-template", "note": "H100 80GB HBM3 total framebuffer as commonly reported (81559 MiB); confirm on real exporter output before use (build plan M1)"},
+    {"id": "power-limit", "rule": "min_value", "params": {"metric": "gpu.power_limit", "min": "700"}, "origin": "vendor-template", "note": "H100 SXM maximum board power (700 W); providers may legitimately configure lower, so treat as contract-specific"},
+    {"id": "sm-clock-busy", "rule": "min_percentile", "params": {"metric": "gpu.sm_clock", "percentile": 50, "min": "1700", "when": {"metric": "gpu.util", "gte": "80"}}, "origin": "customer-entered", "note": "Median SM clock while busy. Placeholder threshold until the calibration gate (build plan M2)"},
+    {"id": "no-xid", "rule": "no_nonzero", "params": {"metric": "gpu.xid_last"}, "origin": "customer-entered"},
+    {"id": "no-dbe", "rule": "counter_increase_max", "params": {"metric": "gpu.ecc_dbe_volatile", "max": "0"}, "origin": "customer-entered"},
+    {"id": "no-row-remap-failure", "rule": "no_nonzero", "params": {"metric": "gpu.row_remap_failure"}, "origin": "vendor-template"},
+    {"id": "heartbeat", "rule": "sample_coverage_min", "params": {}, "origin": "customer-entered", "note": "Some evidence in every 60 s slot"}
+  ]
+}

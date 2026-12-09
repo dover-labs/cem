@@ -1,0 +1,43 @@
+{
+  "about": "32-slot window with one aligned scrape (coverage 1/32 rounds half-even to 0.0312), a duplicate of it, an off-slot scrape at :30 with an XID (rules see it, coverage does not), and a scrape from out-of-scope node-b. Gap runs to the window end.",
+  "profile": "../profile.json",
+  "scrapes": [
+    {
+      "file": "scrape-00-node-a-2026-10-16T000000Z.prom",
+      "observed_at": "2026-10-16T00:00:00Z",
+      "node_hint": null
+    },
+    {
+      "file": "scrape-01-node-a-2026-10-16T000000Z.prom",
+      "observed_at": "2026-10-16T00:00:00Z",
+      "node_hint": null
+    },
+    {
+      "file": "scrape-02-node-a-2026-10-16T000030Z.prom",
+      "observed_at": "2026-10-16T00:00:30Z",
+      "node_hint": null
+    },
+    {
+      "file": "scrape-03-node-b-2026-10-16T000100Z.prom",
+      "observed_at": "2026-10-16T00:01:00Z",
+      "node_hint": null
+    }
+  ],
+  "window": {
+    "start": "2026-10-16T00:00:00Z",
+    "end": "2026-10-16T00:32:00Z"
+  },
+  "first_sample_line": "DCGM_FI_DEV_SM_CLOCK{gpu=\"0\",UUID=\"GPU-node-a-00-0000-0000-000000000000\",pci_bus_id=\"00000000:18:00.0\",device=\"nvidia0\",modelName=\"NVIDIA H100 80GB HBM3\",Hostname=\"node-a\",DCGM_FI_DRIVER_VERSION=\"550.90.07\"} 1980",
+  "first_sample_raw_digest": "sha256:21404ab021b6773716df94ed69210b73faf9d82834d4e01e4549a8810366d14b",
+  "observation_count_all_scrapes": 562,
+  "observation_count_in_scope": 290,
+  "first_in_scope_observation_digest": "sha256:cd24c93f8a5f98b954f4ee9620338f65b7d68c58ccd881e4d34275f4d2a5bea2",
+  "in_scope_observations_root": "sha256:4f8731eac303395fabee6f4bced04022dd4adce74e4dd6915742bdd664b56643",
+  "evaluation_canonical_sha256": "a64a0706b7477f8843afb5e059c841a2a99335e85a05b62e07d201d5721c6984",
+  "summary": {
+    "matched": 0,
+    "potential_discrepancy": 1,
+    "unobserved": 9,
+    "indeterminate": 0
+  }
+}

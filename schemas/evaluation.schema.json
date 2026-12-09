@@ -1,0 +1,496 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://doverlabs.xyz/cem/schemas/v1/evaluation.schema.json",
+  "title": "CEM evaluation (cem.evaluation/1)",
+  "description": "Deterministic output of the policy engine for one window. Four statuses; missing evidence is never matched.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "engine",
+    "profile",
+    "window",
+    "sampling",
+    "compatibility",
+    "coverage",
+    "results",
+    "summary"
+  ],
+  "properties": {
+    "schema": {
+      "const": "cem.evaluation/1"
+    },
+    "engine": {
+      "const": "cem-eval/1"
+    },
+    "profile": {
+      "$ref": "#/$defs/profile_ref"
+    },
+    "window": {
+      "$ref": "#/$defs/window"
+    },
+    "sampling": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "interval_seconds",
+        "expected_slots_per_node"
+      ],
+      "properties": {
+        "interval_seconds": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "expected_slots_per_node": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "compatibility": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "reasons",
+        "supported_profile",
+        "observed_models"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "compatible",
+            "incompatible",
+            "unknown"
+          ]
+        },
+        "reasons": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "code",
+              "value"
+            ],
+            "properties": {
+              "code": {
+                "enum": [
+                  "unknown_supported_profile",
+                  "no_model_observed",
+                  "model_outside_profile"
+                ]
+              },
+              "value": {
+                "oneOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "supported_profile": {
+          "type": "string"
+        },
+        "observed_models": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "coverage": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "expected",
+          "received",
+          "gaps"
+        ],
+        "properties": {
+          "expected": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "received": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "gaps": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "prefixItems": [
+                {
+                  "type": "string",
+                  "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
+                },
+                {
+                  "type": "string",
+                  "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
+                }
+              ],
+              "items": false,
+              "minItems": 2
+            }
+          }
+        }
+      }
+    },
+    "results": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "expectation_id",
+          "rule",
+          "params",
+          "origin",
+          "status",
+          "reason",
+          "coverage",
+          "min_coverage",
+          "mismatch_count",
+          "mismatches",
+          "conflict_count",
+          "conflicts",
+          "inputs",
+          "source_classes"
+        ],
+        "properties": {
+          "expectation_id": {
+            "type": "string"
+          },
+          "rule": {
+            "enum": [
+              "gpu_count_eq",
+              "gpu_model_in",
+              "mig_disabled",
+              "driver_version_in",
+              "min_value",
+              "max_value",
+              "min_percentile",
+              "counter_increase_max",
+              "no_nonzero",
+              "sample_coverage_min"
+            ]
+          },
+          "params": {
+            "type": "object"
+          },
+          "origin": {
+            "enum": [
+              "customer-entered",
+              "imported-from-contract",
+              "vendor-template",
+              "directly-observed",
+              "derived-by-rule"
+            ]
+          },
+          "status": {
+            "enum": [
+              "matched",
+              "potential_discrepancy",
+              "unobserved",
+              "indeterminate"
+            ]
+          },
+          "reason": {
+            "oneOf": [
+              {
+                "enum": [
+                  "incompatible_hardware",
+                  "hardware_unconfirmed",
+                  "conflicting_evidence",
+                  "no_evidence",
+                  "no_qualifying_samples",
+                  "coverage_below_minimum"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "coverage": {
+            "type": "string",
+            "pattern": "^(0(\\.[0-9]*[1-9])?|1)$"
+          },
+          "min_coverage": {
+            "type": "string",
+            "pattern": "^(0(\\.[0-9]*[1-9])?|1)$"
+          },
+          "mismatch_count": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "mismatches": {
+            "type": "array",
+            "maxItems": 20,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "node",
+                "gpu",
+                "gpu_uuid",
+                "at",
+                "metric",
+                "value",
+                "n"
+              ],
+              "properties": {
+                "node": {
+                  "type": "string"
+                },
+                "gpu": {
+                  "oneOf": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "gpu_uuid": {
+                  "oneOf": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "at": {
+                  "oneOf": [
+                    {
+                      "type": "string",
+                      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "metric": {
+                  "type": "string"
+                },
+                "value": {
+                  "type": "string"
+                },
+                "n": {
+                  "oneOf": [
+                    {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "conflict_count": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "conflicts": {
+            "type": "array",
+            "maxItems": 20,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "node",
+                "gpu",
+                "gpu_uuid",
+                "at",
+                "metric",
+                "value",
+                "n",
+                "reason"
+              ],
+              "properties": {
+                "node": {
+                  "type": "string"
+                },
+                "gpu": {
+                  "oneOf": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "gpu_uuid": {
+                  "oneOf": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "at": {
+                  "oneOf": [
+                    {
+                      "type": "string",
+                      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "metric": {
+                  "type": "string"
+                },
+                "value": {
+                  "type": "string"
+                },
+                "n": {
+                  "oneOf": [
+                    {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "reason": {
+                  "enum": [
+                    "multiple_values",
+                    "not_a_number",
+                    "counter_decreased"
+                  ]
+                }
+              }
+            }
+          },
+          "inputs": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "count",
+              "root"
+            ],
+            "properties": {
+              "count": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "root": {
+                "type": "string",
+                "pattern": "^sha256:[0-9a-f]{64}$"
+              }
+            }
+          },
+          "source_classes": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+              "enum": [
+                "guest-observed",
+                "externally-observed",
+                "provider-supplied",
+                "hardware-attested",
+                "cross-source-corroborated",
+                "co-signed",
+                "derived"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "summary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "matched",
+        "potential_discrepancy",
+        "unobserved",
+        "indeterminate"
+      ],
+      "properties": {
+        "matched": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "potential_discrepancy": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "unobserved": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "indeterminate": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    }
+  },
+  "$defs": {
+    "profile_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "version",
+        "digest"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "version": {
+          "type": "string"
+        },
+        "digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        }
+      }
+    },
+    "window": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "start",
+        "end"
+      ],
+      "properties": {
+        "start": {
+          "type": "string",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
+        },
+        "end": {
+          "type": "string",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
+        }
+      }
+    }
+  }
+}
